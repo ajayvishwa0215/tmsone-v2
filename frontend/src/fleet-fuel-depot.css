@@ -1,0 +1,6 @@
+.fuel-tab-panel[hidden] { display: none; }
+.fuel-tabs { margin-block-end: 14px; }
+.fuel-depot .tr-actions { flex-wrap: wrap; }
+.fuel-depot .tr-panel { min-inline-size: 0; }
+.depot-stock-meter { display: block; inline-size: min(100%, 11rem); margin-block: 4px; accent-color: var(--rw-accent, #1765bc); }
+.depot-page { margin-block-start: 12px; align-items: center; }

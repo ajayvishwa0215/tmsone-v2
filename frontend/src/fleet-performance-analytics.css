@@ -1,0 +1,177 @@
+.fleet-trend-workspace {
+  display: grid;
+  gap: .9rem;
+  min-inline-size: 0;
+}
+
+.fleet-trend-panel {
+  min-inline-size: 0;
+}
+
+.fleet-trend-controls {
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(9rem, 13rem) auto;
+  align-items: end;
+  justify-content: start;
+  gap: .65rem;
+}
+
+.fleet-trend-controls button {
+  min-block-size: 2.4rem;
+}
+
+.fleet-trend-scroll {
+  overflow-x: auto;
+  padding: .25rem .25rem .5rem;
+  scrollbar-color: var(--rw-border) transparent;
+}
+
+.fleet-trend-buckets {
+  display: grid;
+  grid-template-columns: repeat(var(--fleet-trend-buckets), minmax(4.5rem, 1fr));
+  gap: .2rem;
+  align-items: stretch;
+  min-inline-size: min-content;
+}
+
+.fleet-trend-bucket {
+  display: grid;
+  grid-template-rows: auto 8.75rem auto;
+  gap: .3rem;
+  justify-items: stretch;
+  inline-size: 100%;
+  margin: 0;
+  padding: .4rem .2rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: .5rem;
+  color: var(--rw-ink);
+  font-size: .73rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.fleet-trend-bucket[aria-pressed='true'],
+.fleet-trend-bucket:hover {
+  background: var(--rw-subtle);
+  border-color: var(--rw-border);
+  color: var(--rw-accent);
+}
+
+.fleet-trend-bucket:focus-visible {
+  outline: 2px solid var(--rw-accent);
+  outline-offset: 2px;
+}
+
+.fleet-trend-bucket-value {
+  display: grid;
+  align-self: end;
+  align-items: end;
+  min-block-size: 2rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.fleet-trend-plot {
+  display: block;
+  position: relative;
+  background: repeating-linear-gradient(to top, transparent 0 calc(25% - 1px), var(--rw-border) calc(25% - 1px) 25%);
+}
+
+.fleet-trend-zero {
+  position: absolute;
+  inset-inline: 0;
+  border-block-end: 1px solid var(--rw-muted);
+}
+
+.fleet-trend-bar {
+  position: absolute;
+  inset-inline: 18%;
+  min-block-size: 2px;
+  border-radius: .3rem;
+  background: color-mix(in srgb, var(--rw-accent) 72%, var(--rw-surface));
+}
+
+.fleet-trend-bucket[aria-pressed='true'] .fleet-trend-bar {
+  background: var(--rw-accent);
+}
+
+.fleet-trend-bucket[data-sample='true'] .fleet-trend-bar {
+  background: repeating-linear-gradient(135deg, var(--rw-accent) 0 4px, color-mix(in srgb, var(--rw-accent) 48%, var(--rw-surface)) 4px 8px);
+}
+
+.fleet-trend-missing {
+  position: absolute;
+  inset-inline: 36%;
+  border-block-end: 3px dotted var(--rw-muted);
+}
+
+.fleet-trend-bucket[data-missing='true'] .fleet-trend-bucket-value {
+  color: var(--rw-muted);
+}
+
+.fleet-trend-selection {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .5rem 1rem;
+  margin-block-start: .65rem;
+  padding: .75rem;
+  border: 1px solid var(--rw-border);
+  border-radius: .6rem;
+  background: var(--rw-subtle);
+}
+
+.fleet-trend-selection div {
+  display: grid;
+  gap: .2rem;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.fleet-trend-selection span,
+.fleet-trend-sample-tag {
+  color: var(--rw-muted);
+  font-size: .75rem;
+}
+
+.fleet-trend-sample-note {
+  margin-block: .85rem 0;
+  padding: .5rem .6rem;
+  border: 1px solid var(--rw-border);
+  border-inline-start: .2rem solid var(--rw-accent);
+  border-radius: .45rem;
+  background: var(--rw-subtle);
+  font-size: .82rem;
+  overflow-wrap: anywhere;
+}
+
+.fleet-trend-sample-tag {
+  display: inline-block;
+  margin-inline-start: .3rem;
+  padding-inline: .25rem;
+  border: 1px solid var(--rw-border);
+  border-radius: .26rem;
+}
+
+.fleet-trend-panel td bdi {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+  .fleet-trend-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fleet-trend-controls button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .fleet-trend-selection {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fleet-trend-selection div:first-child {
+    grid-column: 1 / -1;
+  }
+}

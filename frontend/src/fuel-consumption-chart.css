@@ -1,0 +1,57 @@
+.fuel-consumption .panel-head { align-items: end; }
+.fuel-consumption .tr-field { min-inline-size: min(100%, 9rem); }
+.fuel-consumption-total { align-items: baseline; display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin-block: 0 .9rem; }
+.fuel-consumption-total strong { color: var(--rw-ink); font-size: 1.5rem; }
+.fuel-consumption-total .fuel-consumption-total-link { font: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.fuel-consumption-total span, .fuel-consumption-axis { color: var(--rw-muted); font-size: .78rem; }
+.fuel-consumption-scroll { overflow-x: auto; }
+.fuel-consumption-plot { display: grid; grid-template-columns: max-content minmax(0,1fr); gap: .5rem; }
+.fuel-consumption-plot[data-period='30d'] { min-inline-size: 39rem; }
+.fuel-consumption-plot[data-period='12m'] { min-inline-size: 28rem; }
+.fuel-consumption-axis { display: flex; flex-direction: column; justify-content: space-between; padding-block-end: 1.5rem; text-align: end; }
+.fuel-consumption-columns { display: flex; }
+.fuel-consumption-column {
+  appearance: none;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: var(--rw-muted);
+  cursor: pointer;
+  display: grid;
+  flex: 1 1 0;
+  grid-template-rows: 8.5rem 1.5rem;
+  justify-items: center;
+  min-inline-size: 0;
+  padding: 0;
+}
+.fuel-consumption-column:is(:hover,[aria-pressed='true']) { background-color: var(--rw-hover); }
+.fuel-consumption-column:focus-visible { outline: 2px solid var(--rw-action); outline-offset: -2px; }
+.fuel-consumption-meter {
+  align-items: end;
+  background: repeating-linear-gradient(to top,var(--rw-border) 0 1px,transparent 1px 25%);
+  display: grid;
+  inline-size: 100%;
+  justify-items: center;
+}
+.fuel-consumption-meter > span {
+  background: color-mix(in srgb,var(--rw-action) 72%,var(--rw-surface));
+  border-radius: 4px 4px 0 0;
+  inline-size: 56%;
+  max-inline-size: 2.6rem;
+}
+.fuel-consumption-column[aria-pressed='true'] .fuel-consumption-meter > span { background-color: var(--rw-action); }
+.fuel-consumption-meter > span[data-empty='true'] { min-block-size: 1px; opacity: .5; }
+.fuel-consumption-column small { align-self: center; font-size: .69rem; white-space: nowrap; }
+.fuel-consumption-detail {
+  background: var(--rw-subtle);
+  border: 1px solid var(--rw-border);
+  border-radius: 8px;
+  color: var(--rw-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem .8rem;
+  margin-block-start: .8rem;
+  padding: .55rem .75rem;
+}
+.fuel-consumption-detail strong { color: var(--rw-ink); }
+.fuel-consumption-fills .table-scroll { margin-block: .9rem; }

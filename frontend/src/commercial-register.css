@@ -1,0 +1,70 @@
+.workspace-register {
+  --register-inset: clamp(12px, 3vw, 16px);
+  display: grid;
+  min-inline-size: 0;
+  gap: var(--rw-form-gap, 12px);
+}
+
+.workspace-register__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.workspace-register__header h2 {
+  margin: 0;
+  color: var(--rw-ink);
+  font-size: clamp(1.1rem, 2cqi, 1.35rem);
+  line-height: 1.3;
+}
+
+.workspace-register__header > * {
+  min-inline-size: 0;
+}
+
+.workspace-register__header p {
+  margin: 4px 0 0;
+  max-inline-size: 66ch;
+  font-size: .84rem;
+  line-height: 1.5;
+  color: var(--rw-muted);
+}
+
+.workspace-register__body {
+  min-inline-size: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.workspace-register__body > :not(.table-scroll, .table-wrap) {
+  margin-inline: var(--register-inset);
+}
+
+.workspace-register__body > :first-child:not(.table-scroll, .table-wrap) {
+  margin-block-start: var(--register-inset);
+}
+
+.workspace-register__body > :last-child:not(.table-scroll, .table-wrap) {
+  margin-block-end: var(--register-inset);
+}
+
+.workspace-register__body > :is(.table-scroll, .table-wrap) {
+  margin-inline: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.workspace-register__body > :is(.table-scroll, .table-wrap) table {
+  margin: 0;
+}
+
+.workspace-register__body tbody > tr:last-child > td {
+  border-block-end: 0;
+}
+
+.workspace-register-detail {
+  min-inline-size: 0;
+  scroll-margin-block-start: 110px;
+}

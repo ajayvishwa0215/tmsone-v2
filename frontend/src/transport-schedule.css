@@ -1,0 +1,5 @@
+.schedule-orders { max-block-size: 20rem; overflow: auto; }
+.schedule-proposal { min-inline-size: 0; gap: 8px; }
+.schedule-proposal h3 { margin-block-end: 0; }
+.schedule-proposal table { min-inline-size: 29rem; }
+.schedule-receipt { margin: 0; }

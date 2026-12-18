@@ -1,0 +1,52 @@
+.cb-active-row { background: var(--rw-selected); }
+.cb-table td small { display: block; color: var(--muted); margin-block: 4px; }
+.cb-table td .text-button { padding: 0; text-align: start; }
+.cb-status[data-status="APPROVED"], .cb-status[data-status="ISSUED"],
+.cb-status[data-status="SETTLED"], .cb-status[data-status="GOOD"] { color: #086245; background: #e3f5ed; }
+.cb-status[data-status="VOID"], .cb-status[data-status="DAMAGE"] { color: #8b3038; background: #f9e8e9; }
+.cb-status[data-status="SHORTAGE"], .cb-status[data-status="PART_DELIVERY"] { color: #79521d; background: #fff1d9; }
+.cb-choices { border: 1px solid var(--rw-border, #d9e4f2); border-radius: 12px; padding: 10px 14px; min-inline-size: 0; }
+.cb-choices legend { padding: 0 6px; font-weight: 600; }
+.cb-choices > label { display: flex; align-items: center; gap: var(--rw-form-actions-gap, 8px); min-block-size: var(--rw-form-control-height, 40px); padding: 7px 2px; }
+.cb-choices > label + label { border-block-start: 1px solid var(--rw-border, #e5edf5); }
+.cb-choices > label small { display: block; color: var(--muted); margin-block-start: 4px; }
+.cb-extra .tr-form { padding: 4px 0; }
+.cb-history { padding: 18px 20px; }
+.cb-history h3 { margin-block: 0 10px; }
+.cb-history > div { padding-block: 10px; border-bottom: 1px solid #e1eaf3; display: flex; flex-wrap: wrap; gap: 6px 12px; }
+.cb-history > div span { color: var(--muted); }
+.cb-history p { flex-basis: 100%; margin: 0; overflow-wrap: anywhere; }
+.cb-form-total { background: #eef5fd; border-radius: 12px; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 10px 20px; justify-content: space-between; }
+.entry-drawer .cb-addresses {
+  margin-block: 0;
+}
+
+.cb-addresses > .tr-field {
+  grid-column: auto;
+}
+
+.cb-tax-preview,
+.cb-tax-breakdown {
+  border: 1px solid var(--rw-border, #d9e4f2);
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  min-inline-size: 0;
+}
+
+.cb-tax-breakdown h3,
+.cb-tax-preview h3 {
+  margin-block: 0 0.5rem;
+}
+
+.cb-tax-preview > :is(details, .cb-tax-breakdown) {
+  margin-block-start: 0.75rem;
+}
+
+.cb-tax-preview summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cb-tax-preview details .table-wrap {
+  margin-block-start: 0.5rem;
+}

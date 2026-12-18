@@ -1,0 +1,27 @@
+.driver-workspace, .driver-detail { display:grid; gap:1rem; min-inline-size:0; }
+.driver-trip-list { display:grid; gap:.65rem; }
+.driver-trip-table tr[data-selected='true'] { background:var(--rw-selected); }
+.driver-trip { display:flex; gap:1rem; justify-content:space-between; align-items:center; inline-size:100%; text-align:start; min-inline-size:0;
+  padding:.8rem 1rem; border:1px solid var(--line,#dfe7ef); border-radius:.7rem; color:inherit; background:transparent; }
+.driver-trip:hover, .driver-trip[aria-expanded="true"] { border-color:var(--rw-accent); background:var(--rw-selected); }
+.driver-trip > span:first-child { display:grid; gap:.2rem; min-inline-size:0; overflow-wrap:anywhere; }
+.driver-trip small { color:var(--muted,#61748b); }
+.driver-tabs, .driver-actions { display:flex; flex-wrap:wrap; gap:.55rem; }
+.driver-record-list { display:grid; gap:.7rem; list-style:none; margin:0; padding:0; }
+.driver-record-list li { padding:.75rem; border:1px solid var(--line,#dfe7ef); border-radius:.65rem; overflow-wrap:anywhere; }
+.driver-record-head { display:flex; gap:.65rem; justify-content:space-between; align-items:center; }
+.driver-record-list h3 { margin:0; font-size:1rem; }
+.driver-record-list p { margin:.4rem 0; }
+.driver-note { white-space:pre-wrap; overflow-wrap:anywhere; }
+.driver-editor { scroll-margin-block-start:1rem; }
+.driver-record-context { margin:0; }
+.driver-checks { display:grid; gap:.45rem; border:1px solid var(--line,#dfe7ef); padding:.75rem; border-radius:.55rem; }
+.driver-checks label { display:flex; align-items:center; gap:.5rem; }
+.driver-checks input { inline-size:1rem; block-size:1rem; }
+.driver-trip:focus-visible, .driver-workspace button:focus-visible, .driver-workspace a:focus-visible { outline:2px solid var(--rw-accent); outline-offset:2px; }
+@media (max-width:640px) {
+  .driver-record-head { align-items:flex-start; }
+  .driver-workspace button, .driver-workspace a.small-button { min-block-size:44px; }
+  .driver-tabs button { flex:1; }
+  .driver-workspace .tr-grid { grid-template-columns:minmax(0,1fr); }
+}

@@ -1,0 +1,98 @@
+.app .content:has(> .digital-form-page) > .hero--workspace {
+  display: none;
+}
+
+.digital-form-page {
+  --digital-form-width: 1000px;
+  min-width: 0;
+}
+
+.digital-form-page--request { --digital-form-width: 1050px; }
+.digital-form-page--response { --digital-form-width: 950px; }
+.digital-form-page--proof { --digital-form-width: 900px; }
+
+.digital-form-page__hero {
+  padding: 24px 29px;
+  overflow: hidden;
+  border-radius: 19px;
+  background: var(--rw-reference-hero-bg, var(--rw-hero-bg));
+  color: var(--rw-hero-ink, #fff);
+  box-shadow: 0 9px 24px #10357622;
+}
+
+.digital-form-page__context {
+  display: inline-block;
+  padding: 4px 9px;
+  border: 1px solid var(--rw-hero-badge-border, #ffffff40);
+  border-radius: 20px;
+  background: var(--rw-hero-badge-bg, #ffffff16);
+  color: var(--rw-hero-muted, #e5f1ff);
+  text-transform: uppercase;
+  font-size: .6875rem;
+  font-weight: 700;
+  letter-spacing: .035em;
+}
+
+.digital-form-page__hero h1 {
+  margin: 8px 0 3px;
+  font-family: Manrope, 'Segoe UI', system-ui, sans-serif;
+  font-size: clamp(22px, 2.4vw, 27px);
+  font-weight: 800;
+  line-height: 1.25;
+  scroll-margin-block-start: 92px;
+}
+
+.digital-form-page__hero h1:focus {
+  outline: 0;
+}
+
+.digital-form-page__hero p {
+  margin: 0;
+  color: var(--rw-hero-muted, #e7f2ff);
+}
+
+.digital-form-page__card {
+  width: min(var(--digital-form-width), 100%);
+  margin: var(--rw-workspace-section-gap, var(--rw-form-section-gap)) auto 0;
+  padding: clamp(15px, 2.2vw, 24px);
+  border: 1px solid var(--rw-border, #e2e8f1);
+  border-radius: 14px;
+  background: var(--rw-surface, #fff);
+  box-shadow: 0 4px 16px #1737640c;
+}
+
+.digital-form-page__card .tr-grid {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  align-items: start;
+  margin-block: 0;
+}
+
+.digital-form-page__card .tr-field:has(:is(input, select, textarea):required) > span:first-child::after {
+  content: ' *';
+  color: #c83b45;
+}
+
+.digital-form-page__card .entry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--rw-form-actions-gap);
+  margin-block-start: var(--rw-form-section-gap);
+  padding-block-start: var(--rw-form-gap);
+  border-block-start: 1px solid var(--rw-border, #e2e8f1);
+}
+
+.digital-form-page__card .tr-grid > :is(.tr-error, .tr-note) {
+  margin: 0;
+}
+
+@media (max-width: 680px) {
+  .digital-form-page__hero {
+    padding: 19px;
+  }
+
+  .digital-form-page__card .tr-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

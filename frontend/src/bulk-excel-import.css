@@ -1,0 +1,212 @@
+.entry-drawer:has(.bulk-excel) {
+  inline-size: min(1120px, 100%);
+  --entry-gutter: clamp(16px, 2.7vw, 34px);
+}
+
+.entry-drawer:has(.bulk-excel) .entry-drawer__header {
+  padding-block: clamp(16px, 2.2vw, 28px);
+  background: var(--rw-surface);
+}
+
+.entry-drawer:has(.bulk-excel) .entry-drawer__header h2 {
+  font-size: clamp(1.2rem, 1.75vw, 1.6rem);
+  letter-spacing: -.025em;
+}
+
+[dir='rtl'] .entry-drawer:has(.bulk-excel) .entry-drawer__header h2 { letter-spacing: normal; }
+.entry-drawer:has(.bulk-excel) .entry-drawer__header p { font-size: .9rem; }
+.entry-drawer:has(.bulk-excel) .entry-drawer__content { background: var(--rw-subtle); }
+
+.bulk-excel {
+  display: grid;
+  gap: 16px;
+  min-inline-size: 0;
+  --import-line: color-mix(in srgb, var(--rw-border) 88%, var(--rw-accent));
+  --import-shadow: 0 8px 22px color-mix(in srgb, var(--rw-ink) 6%, transparent);
+}
+
+.bulk-excel__steps {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 2px 0;
+  gap: 10px;
+  list-style: none;
+  overflow-x: auto;
+}
+
+.bulk-excel__steps li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  color: var(--rw-muted);
+}
+
+.bulk-excel__steps li:not(:last-child)::after {
+  content: '';
+  inline-size: clamp(12px, 5vw, 66px);
+  block-size: 1px;
+  margin-inline-start: 4px;
+  background: var(--rw-border);
+}
+
+.bulk-excel__steps li[data-complete]::after { background: var(--rw-accent); }
+.bulk-excel__steps li[aria-current] { font-weight: 700; color: var(--rw-ink); }
+
+.bulk-excel__steps li > span {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 27px;
+  block-size: 27px;
+  border: 1px solid var(--rw-border);
+  border-radius: 50%;
+  background: var(--rw-surface);
+}
+
+.bulk-excel__steps li[aria-current] > span {
+  border-color: var(--rw-accent);
+  color: var(--rw-accent);
+  background: var(--rw-selected);
+}
+
+.bulk-excel__steps li[data-complete] > span {
+  color: var(--rw-surface);
+  background: var(--rw-accent);
+  border-color: var(--rw-accent);
+}
+
+.bulk-excel__source,
+.bulk-excel__review,
+.bulk-excel__progress {
+  display: grid;
+  gap: 14px;
+  min-inline-size: 0;
+  padding: clamp(14px, 2.2vw, 24px);
+  border: 1px solid var(--import-line);
+  border-radius: 15px;
+  background: var(--rw-surface);
+  box-shadow: var(--import-shadow);
+}
+
+.bulk-excel__source-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bulk-excel h3 { margin: 0; font: inherit; font-weight: 700; scroll-margin-block: 12px; }
+
+.bulk-excel__fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-inline-size: 0;
+}
+
+.bulk-excel__fields > :is(p, .tr-wide) { grid-column: 1 / -1; }
+
+.bulk-excel__drop {
+  display: grid;
+  justify-items: center;
+  row-gap: 8px;
+  min-inline-size: 0;
+  padding: clamp(16px, 2.2vw, 27px) 16px;
+  border: 1.5px dashed var(--import-line);
+  border-radius: 12px;
+  text-align: center;
+  overflow-wrap: anywhere;
+  background: linear-gradient(160deg, var(--rw-surface), color-mix(in srgb, var(--rw-selected) 50%, var(--rw-surface)));
+}
+
+.bulk-excel__drop[data-dragging] {
+  border-color: var(--rw-accent);
+  background: var(--rw-selected);
+}
+
+.bulk-excel__upload-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  margin-block-end: 3px;
+  border: 1px solid var(--import-line);
+  border-radius: 11px;
+  color: var(--rw-accent);
+  background: var(--rw-surface);
+  box-shadow: var(--import-shadow);
+  font-size: 1.55rem;
+  font-weight: 650;
+}
+
+.bulk-excel__drop small,
+.bulk-excel__cell small,
+.bulk-excel__options small { color: var(--rw-muted); }
+
+.bulk-excel__drop button { margin-block-start: 4px; }
+.bulk-excel__source-actions a { text-decoration: none; }
+.bulk-excel__options { border-block-start: 1px solid var(--rw-border); padding-block-start: 12px; }
+.bulk-excel__options summary { color: var(--rw-muted); cursor: pointer; inline-size: fit-content; }
+.bulk-excel__options label { display: flex; align-items: center; gap: 8px; margin-block-start: 8px; inline-size: fit-content; }
+.bulk-excel__options input { accent-color: var(--rw-accent); }
+.bulk-excel__options small { display: block; margin-block-start: 4px; }
+
+.bulk-excel__progress-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bulk-excel__progress-label span { font-variant-numeric: tabular-nums; color: var(--rw-accent); }
+.bulk-excel__progress progress { inline-size: 100%; block-size: 9px; accent-color: var(--rw-accent); }
+
+.bulk-excel__metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.bulk-excel__metrics > div {
+  --metric-tint: var(--rw-border);
+  display: grid;
+  gap: 3px;
+  padding: 11px 14px;
+  border: 1px solid color-mix(in srgb, var(--metric-tint) 31%, var(--rw-border));
+  border-radius: 10px;
+  color: var(--rw-ink);
+  background: color-mix(in srgb, var(--metric-tint) 8%, var(--rw-surface));
+}
+
+.bulk-excel__metrics [data-tone='valid'] { --metric-tint: #169a67; }
+.bulk-excel__metrics [data-tone='error'] { --metric-tint: #ce4866; }
+.bulk-excel__metrics [data-tone='warning'] { --metric-tint: #c27c13; }
+.bulk-excel__metrics dt { color: var(--rw-muted); font-size: .83rem; }
+.bulk-excel__metrics dd { margin: 0; font-size: 1.32rem; font-weight: 700; }
+.bulk-excel__filters { align-items: end; flex-wrap: wrap; }
+.bulk-excel__filters .tr-field { flex: 1 1 12rem; }
+
+.bulk-excel__cell {
+  display: grid;
+  gap: 6px;
+  min-inline-size: 0;
+  justify-items: start;
+  border: 1px solid var(--rw-border);
+  background: var(--rw-subtle);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.bulk-excel__table { max-inline-size: 100%; overflow-x: auto; }
+.bulk-excel__table table { min-inline-size: 34rem; }
+.bulk-excel__table :is(th, td) { text-align: start; vertical-align: top; white-space: normal; overflow-wrap: anywhere; }
+.bulk-excel__table ul { margin: 0; padding-inline-start: 1rem; }
+.bulk-excel__table li[data-severity='ERROR'] { color: var(--rw-danger, inherit); }
+.bulk-excel__receipts { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 0; padding-inline-start: 20px; }
+.bulk-excel__footer { margin-block-start: 4px; flex-wrap: wrap; background: var(--rw-subtle); }

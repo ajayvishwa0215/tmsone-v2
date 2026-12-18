@@ -1,0 +1,16 @@
+**
+!package.json
+!package-lock.json
+!vite.config.ts
+!tsconfig.json
+!gateway.conf.template
+!index.html
+!public/
+!public/**
+!src/
+!src/**
+.env*
+**/.env*
+**/*.pem
+**/*.key
+

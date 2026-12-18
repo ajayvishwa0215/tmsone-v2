@@ -1,0 +1,65 @@
+.load-reallocation > fieldset {
+  min-inline-size: 0;
+}
+
+.load-reallocation-orders {
+  margin: 0;
+  border: 0;
+  padding: 0;
+}
+
+.load-reallocation-orders legend,
+.load-reallocation-preview h3,
+.load-reallocation-preview h4 {
+  margin-block: 0 8px;
+  font-weight: 700;
+}
+
+.load-reallocation-orders .table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--rw-border);
+  border-radius: 10px;
+}
+
+.load-reallocation-orders table {
+  width: 100%;
+}
+
+.load-reallocation-summary {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+}
+
+.load-reallocation-summary .tr-inset {
+  min-inline-size: 0;
+  padding: 12px;
+}
+
+.load-reallocation-summary .tr-facts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr));
+}
+
+.load-reallocation-summary :is(dd, dt) {
+  overflow-wrap: anywhere;
+}
+
+.load-reallocation-reference {
+  display: inline-block;
+  margin-inline-end: .45em;
+}
+
+.load-reallocation-history {
+  margin-block-start: 14px;
+}
+
+.load-reallocation-history summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.load-reallocation-history > .tr-inset,
+.load-reallocation-history .load-reallocation-preview {
+  margin-block-start: 8px;
+}

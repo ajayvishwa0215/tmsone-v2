@@ -1,0 +1,70 @@
+.branches-workspace {
+  display: grid;
+  gap: 16px;
+}
+
+.branch-table {
+  margin-block-start: 12px;
+}
+
+.branch-default-hint {
+  margin-block: 10px 0;
+}
+
+.branch-user-search,
+.branch-default-field {
+  max-width: 360px;
+  margin-block-start: 16px;
+}
+
+.branch-username {
+  display: block;
+  margin-block-start: 2px;
+}
+
+.branch-grants {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  gap: 8px;
+  min-width: 0;
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.branch-grants legend {
+  margin-block-end: 8px;
+  color: #354f6c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.branch-grant {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #dce6f2;
+  border-radius: 8px;
+  color: #193456;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.branch-grant input {
+  flex: none;
+  accent-color: #175fcb;
+}
+
+.branch-grant:has(input:checked) {
+  border-color: #8fb7ea;
+  background: #f1f7ff;
+}
+
+.branch-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-block-start: 16px;
+}

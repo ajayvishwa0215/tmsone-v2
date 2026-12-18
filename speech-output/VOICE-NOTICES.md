@@ -1,0 +1,11 @@
+# Dyna bundled voices
+
+Generated speech uses local model inference.
+
+- **French (France), female.** [SIWIS medium](https://huggingface.co/rhasspy/piper-voices/tree/614fc090ceb399b07c52e6c9e4c8cc6523a44b9f/fr/fr_FR/siwis/medium) from the Piper voices project uses the [SIWIS French Speech Synthesis Database](https://datashare.ed.ac.uk/handle/10283/2353) by Honnet, Lazaridis, Garner and Yamagishi, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The model card is included under `/opt/models/french`. The application uses unmodified weights, French phonemes from the separate Debian eSpeak NG executable, and a slightly slower pace in Warm mode. Generated French narration is synchronized with the chapter captions.
+
+- **Indian English, female and male.** [Indic Tiny TTS: Indian English](https://huggingface.co/sulabhkatiyar/indic-tiny-tts-english/tree/c2b1dd7607a2198483a7373a4d861e6663cc1c7c) by Sulabh Katiyar. The acoustic weights are CC BY 4.0. The two English voices were trained on the LIMMITS 2024 corpus, © Indian Institute of Science, Bangalore, SPIRE Lab and the SYSPIN project, also CC BY 4.0. The model uses the Matcha-TTS architecture and the original Vocos vocoder, documented with their MIT attribution in the upstream license. The original license, model card and runtime notices ship under `/opt/models/english`.
+- **Modern Standard Arabic, female and male.** [tiny-voca-arabic v2.1](https://huggingface.co/oddadmix/tiny-voca-arabic-v2.1/tree/8562a4eabc31f6d01f3c65ac96df4ad9f6af254b) by oddadmix, Apache 2.0, using the two assistant voices `a000` and `am6`. It is based on the Apache 2.0 tiny-voca architecture by Muhammed Nazeem. The upstream license and model card ship under `/opt/models/arabic`.
+- **Arabic diacritization.** [CATT](https://github.com/abjadai/catt/releases/tag/v2) by Abjad AI, Apache 2.0, with the pinned ONNX runtime adapter from the tiny-voca Arabic project. Its license ships under `/opt/models/catt/catt_tashkeel`.
+
+Indian English uses the base model with its runtime speed set slightly slower in Warm mode. The Arabic model receives Arabic text, including Arabic spellings of any Latin letters in identifiers. Language voices and source models are synthetic speech engines and are not identified as human speakers.

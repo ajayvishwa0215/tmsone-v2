@@ -1,0 +1,50 @@
+.driver-notifications-trigger,
+.driver-notifications-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.driver-notifications-trigger > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-block-size: 44px;
+}
+
+.driver-notifications-badge,
+.driver-notifications-unread {
+  background: var(--rw-selected, #e8f2ff);
+  border-radius: 999px;
+  color: var(--rw-accent, #1457b5);
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+
+.driver-notifications-toolbar {
+  justify-content: space-between;
+  margin-block-end: 14px;
+}
+
+.driver-notifications-toolbar > p {
+  margin: 0;
+}
+
+.driver-notifications-inbox .driver-record-head {
+  flex-wrap: wrap;
+}
+
+.driver-notifications-unread {
+  font-size: .8rem;
+}
+
+.driver-notifications-inbox .tr-actions {
+  margin-block-start: 10px;
+}
+
+@media (max-width: 640px) {
+  .driver-notifications-inbox .tr-actions > button {
+    min-block-size: 44px;
+  }
+}

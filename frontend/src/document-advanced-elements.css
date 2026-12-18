@@ -1,0 +1,57 @@
+.da-table-options,
+.da-columns[open] {
+  display: grid;
+  gap: 10px;
+}
+
+.da-columns {
+  border: 1px solid var(--rw-border);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.da-columns summary {
+  color: var(--rw-ink);
+  font-size: .82rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.da-columns ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 4px;
+}
+
+.da-columns li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  border-block-end: 1px solid var(--rw-border);
+  padding: 4px 0;
+  font-size: .8rem;
+}
+
+.da-columns li > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.da-columns li .tr-actions {
+  flex: 0 0 auto;
+  flex-wrap: nowrap;
+  gap: 3px;
+}
+
+.da-columns li .small-button {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0 4px;
+}
+
+.da-columns > .small-button {
+  justify-self: start;
+}

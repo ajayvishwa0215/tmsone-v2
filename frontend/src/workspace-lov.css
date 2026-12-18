@@ -1,0 +1,93 @@
+:where(.app, .entry-drawer, .sign-in) select:not([multiple], [size], :disabled) {
+  cursor: pointer;
+}
+
+:where(.app, .entry-drawer) select.field:not([multiple], [size]):hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--rw-accent, #185bb0) 32%, var(--rw-border, #dce5ef));
+}
+
+:where(.app, .entry-drawer, .sign-in) select.field:not([multiple], [size]) {
+  max-inline-size: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+:where(.app, .entry-drawer) select.field:focus-visible {
+  outline: 2px solid var(--rw-accent, #185bb0);
+  outline-offset: 2px;
+}
+
+/* The enhanced panel keeps the browser's select, keyboard, and form behavior. */
+@supports (appearance: base-select) and selector(::picker(select)) {
+  @media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) {
+      appearance: base-select;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size])::picker(select) {
+      appearance: base-select;
+      inline-size: clamp(12rem, anchor-size(self-inline, 14rem), min(30rem, calc(100dvw - 24px)));
+      max-block-size: min(20rem, 55dvh);
+      margin-block: 6px;
+      padding: 5px;
+      border: 1px solid var(--rw-border, #dce5ef);
+      border-radius: 13px;
+      background: var(--rw-surface, #fff);
+      color: var(--rw-ink, #162941);
+      box-shadow: 0 12px 32px #11294330, 0 2px 8px #11294315;
+      font-family: inherit;
+      font-size: .88rem;
+      line-height: 1.4;
+      overflow: auto;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem;
+      min-block-size: 36px;
+      padding: 7px 9px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--rw-ink, #162941);
+      white-space: normal;
+      overflow-wrap: anywhere;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) option:checked {
+      border-color: color-mix(in srgb, var(--rw-accent, #185bb0) 17%, var(--rw-border, #dce5ef));
+      background: var(--rw-selected, #e9f2fb);
+      color: var(--rw-ink, #162941);
+      font-weight: 650;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) option:enabled:is(:hover, :focus-visible) {
+      border-color: color-mix(in srgb, var(--rw-accent, #185bb0) 40%, var(--rw-border, #dce5ef));
+      background: var(--rw-hover, #f1f6fb);
+      outline: none;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) option:disabled {
+      color: var(--rw-muted, #5a6e86);
+      opacity: .7;
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size]) option::checkmark {
+      order: 1;
+      flex: none;
+      color: var(--rw-accent, #185bb0);
+    }
+
+    :where(.app, .entry-drawer, .sign-in) select:not([multiple], [size])::picker-icon {
+      color: var(--rw-muted, #5a6e86);
+    }
+
+  }
+}

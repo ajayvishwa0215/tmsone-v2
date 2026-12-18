@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "tmsOne.ai",
+  "short_name": "tmsOne.ai",
+  "description": "Transport and fleet operations workspace.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2f4f7",
+  "theme_color": "#283851",
+  "icons": [
+    { "src": "/icons/tmsone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/tmsone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/tmsone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

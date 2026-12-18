@@ -1,0 +1,26 @@
+.driver-workspace__views { display:flex; flex-wrap:wrap; gap:.5rem; }
+.driver-schedule { min-inline-size:0; }
+.driver-schedule__toolbar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.75rem; margin-block-end:1rem; }
+.driver-schedule__views, .driver-schedule__period { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; }
+.driver-schedule__period strong { font-size:.94rem; overflow-wrap:anywhere; text-align:center; }
+.driver-schedule__period .small-button { display:grid; place-items:center; inline-size:2.75rem; padding:0; font-size:1.25rem; }
+.driver-schedule__weekdays, .driver-schedule__days { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); gap:.28rem; }
+.driver-schedule__weekdays { margin-block-end:.25rem; color:var(--muted); font-size:.74rem; }
+.driver-schedule__weekdays span { text-align:center; }
+.driver-schedule__days, .driver-schedule__agenda .driver-trip-list { margin:0; padding:0; list-style:none; }
+.driver-schedule__days button { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.22rem;
+  min-inline-size:0; inline-size:100%; min-block-size:3.1rem; padding:.24rem; border:1px solid var(--line);
+  border-radius:.55rem; background:transparent; color:inherit; font:inherit; }
+.driver-schedule__days button:hover, .driver-schedule__days button[aria-current='date'] { border-color:var(--rw-accent); }
+.driver-schedule__days button[aria-pressed='true'] { border-color:var(--rw-accent); background:var(--rw-selected); font-weight:700; }
+.driver-schedule__day-count { padding:.04em .44em; border-radius:1em; background:var(--rw-selected); font-size:.68rem; line-height:1.3; }
+.driver-schedule__agenda { margin-block-start:1rem; }
+.driver-schedule__agenda h3, .driver-schedule__day-heading { font-size:.95rem; margin-block:1rem .45rem; }
+.driver-schedule__agenda .tr-status { flex-shrink:0; max-inline-size:45%; }
+@media (max-width:640px) {
+  .driver-schedule__toolbar, .driver-schedule__views { inline-size:100%; }
+  .driver-schedule__views button, .driver-workspace__views button { flex:1; min-inline-size:0; }
+  .driver-schedule__period { display:grid; grid-template-columns:auto minmax(0,1fr) auto auto; inline-size:100%; gap:.28rem; }
+  .driver-schedule__period strong { font-size:.83rem; }
+  .driver-schedule__period button { padding-inline:.55rem; }
+}

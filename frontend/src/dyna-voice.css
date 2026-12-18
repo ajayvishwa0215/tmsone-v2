@@ -1,0 +1,49 @@
+.dyna-voice-settings {
+  display: grid;
+  gap: .9rem;
+  min-inline-size: 0;
+}
+
+.dyna-voice-language {
+  min-inline-size: 0;
+  margin: 0;
+  padding: .75rem .9rem .9rem;
+  border: 1px solid var(--rw-border);
+  border-radius: .75rem;
+  background: var(--rw-subtle);
+}
+
+.dyna-voice-language legend {
+  padding-inline: .3rem;
+  color: var(--rw-ink);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.dyna-voice-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: .65rem;
+}
+
+.dyna-voice-field {
+  display: grid;
+  gap: .35rem;
+  min-inline-size: 0;
+  color: var(--rw-ink);
+  font-size: .85rem;
+}
+
+.dyna-voice-field > select {
+  min-inline-size: 0;
+  inline-size: 100%;
+}
+
+.dyna-voice-language > .tr-note {
+  margin-block: .6rem;
+  overflow-wrap: anywhere;
+}
+
+.dyna-voice-language > .dyna-voice-field + button {
+  margin-block-start: .65rem;
+}

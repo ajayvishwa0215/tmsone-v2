@@ -1,0 +1,119 @@
+.wp-workspace {
+  margin-top: 18px;
+}
+
+.wp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px 0 4px;
+}
+
+.wp-tabs button {
+  font-size: 12px;
+}
+
+.wp-table td small {
+  display: block;
+  margin-top: 4px;
+  color: var(--rw-muted, #55708f);
+}
+
+.wp-table td .wp-alert {
+  color: #985b08;
+  font-weight: 650;
+}
+
+.wp-state[data-wp-state="OPEN"],
+.wp-state[data-wp-state="SCHEDULED"],
+.wp-state[data-wp-state="PENDING"] {
+  color: #244f83;
+  background: #eaf2fa;
+}
+
+.wp-state[data-wp-state="WAITING_PARTS"],
+.wp-state[data-wp-state="PART_RECEIVED"] {
+  color: #8c5308;
+  background: #fff3d8;
+}
+
+.wp-state[data-wp-state="COMPLETED"],
+.wp-state[data-wp-state="RECEIVED"],
+.wp-state[data-wp-state="APPROVED"] {
+  color: #145d3c;
+  background: #e2f5eb;
+}
+
+.wp-state[data-wp-state="CANCELLED"],
+.wp-state[data-wp-state="REJECTED"] {
+  color: #7b3840;
+  background: #fbe9e9;
+}
+
+.wp-fieldset {
+  border: 0;
+  min-inline-size: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.wp-error-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.wp-checkbox {
+  display: inline-flex;
+  align-items: center;
+  align-self: end;
+  gap: 8px;
+  padding-block: 9px;
+  color: #243f64;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.wp-checkbox input {
+  flex: 0 0 auto;
+  margin: 0;
+  accent-color: #0b60cb;
+}
+
+.wp-detail {
+  border-top: 1px solid #dae4ef;
+  margin-top: 20px;
+  padding-top: 16px;
+}
+
+.wp-detail h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.wp-timeline {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.wp-timeline li {
+  border-inline-start: 3px solid #94b8e2;
+  background: #f4f8fc;
+  border-radius: 7px;
+  padding: 10px 12px;
+}
+
+.wp-timeline strong,
+.wp-timeline small {
+  display: block;
+}
+
+.wp-timeline small,
+.wp-timeline p {
+  margin: 4px 0 0;
+  color: #3a5574;
+}

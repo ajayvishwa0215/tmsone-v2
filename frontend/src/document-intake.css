@@ -1,0 +1,62 @@
+.intake-kind-tabs { margin-block: 12px; }
+.intake-kind-tabs button[aria-pressed='true'] { background: var(--rw-accent); color: var(--rw-surface); }
+.entry-drawer.entry-drawer--wide:has(.intake-review) { inline-size: min(1180px, 100%); }
+.entry-drawer .intake-review { container: intake-review / inline-size; }
+.intake-review > .tr-heading { align-items: center; gap: 12px 16px; }
+.intake-review > .tr-heading > .tr-actions {
+  min-inline-size: 0;
+  justify-content: flex-end;
+  align-items: stretch;
+  margin-inline-start: auto;
+}
+.intake-review > .tr-heading > .tr-actions > :is(button, a) { max-inline-size: 100%; }
+.intake-register table { min-inline-size: 33rem; }
+.intake-register [aria-disabled='true'] { opacity: .64; cursor: wait; }
+.intake-review-info { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 15px; margin-block: 12px; overflow-wrap: anywhere; }
+.intake-review-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); align-items: start; gap: 16px; }
+.intake-source { min-inline-size: 0; padding: 12px; border: 1px solid var(--rw-border); border-radius: 12px; background: var(--rw-subtle); }
+.intake-source .tr-actions { justify-content: center; margin-block-end: 12px; }
+.intake-source img { display: block; inline-size: 100%; object-fit: contain; border: 1px solid var(--rw-border); background: white; }
+.intake-fields { min-inline-size: 0; }
+.intake-fields > .tr-note { margin-block-start: 0; }
+.intake-review-match,.intake-review-fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-block-end: 13px; }
+.intake-review-match { align-items: end; }
+.intake-review :is(.tr-field, .lov-value) { min-inline-size: 0; }
+.intake-review .tr-field > span { overflow-wrap: anywhere; }
+.intake-match-message { grid-column: 1 / -1; margin-block: 0; }
+.intake-master-action { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 9px 10px; background: var(--rw-subtle); border-radius: 9px; }
+.intake-master-action span { color: var(--rw-muted); font-size: .8rem; }
+.intake-master-source { margin-block-end: 13px; padding: 9px 10px; border: 1px solid var(--rw-border); border-radius: 9px; }
+.intake-master-source summary { cursor: pointer; font-weight: 600; }
+.intake-master-source > .intake-review-fields { margin-block: 10px 0; }
+.intake-location-link { display: grid; justify-items: start; gap: 7px; margin-block-start: 8px; }
+.intake-location-link .tr-field { inline-size: 100%; min-inline-size: 0; }
+.intake-field { min-inline-size: 0; padding: 9px 10px; border: 1px solid var(--rw-border); border-radius: 9px; }
+.intake-field--notes { grid-column: 1 / -1; }
+.intake-field--notes textarea { inline-size: 100%; resize: vertical; }
+.intake-confidence { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 7px; margin-block-start: 5px; font-size: .74rem; color: var(--rw-muted); }
+.intake-confidence[data-level='review'] { color: var(--rw-warning,#895617); }
+.intake-confidence .text-button { padding: 0; font-size: inherit; }
+.intake-evidence { display: block; margin-block-start: 4px; color: var(--rw-muted); overflow-wrap: anywhere; font-size: .72rem; line-height: 1.4; }
+.intake-review-actions { display: grid; gap: 10px; padding-block-start: 10px; border-block-start: 1px solid var(--rw-border); }
+.intake-review-actions > .tr-check { align-items: start; }
+.intake-review-actions > .tr-actions { justify-content: flex-end; align-items: stretch; }
+.intake-history { border-block-start: 1px solid var(--rw-border); margin-block-start: 14px; padding-block-start: 12px; }
+.intake-history summary { cursor: pointer; font-weight: 650; }
+.intake-history-entry { margin-block: 7px; padding: 8px 10px; border: 1px solid var(--rw-border); border-radius: 9px; }
+.intake-history-entry dl { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); gap: 7px; }
+.intake-history-entry dd { margin: 0; overflow-wrap: anywhere; }
+@container intake-review (max-width: 720px) {
+  .intake-review-grid { grid-template-columns: minmax(0,1fr); }
+  .intake-source img { max-block-size: 22rem; }
+}
+@container intake-review (max-width: 530px) {
+  .intake-review > .tr-heading > .tr-actions {
+    display: grid;
+    flex-basis: 100%;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    grid-auto-rows: 1fr;
+    margin-inline-start: 0;
+  }
+  .intake-review-fields,.intake-review-match { grid-template-columns: minmax(0,1fr); }
+}

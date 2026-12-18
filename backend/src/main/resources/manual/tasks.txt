@@ -1,0 +1,97 @@
+# First match wins. Chapter:h3 number:optional list item numbers   extra permission   normalized task terms
+workspace-basics:3 - password|mot de passe|كلمه المرور|كلمه السر|كلمة المرور|كلمة السر
+workspace-basics:0:4 - language|langue|theme|لغة|لغه|مظهر
+workspace-basics:1 - search.*document|recherch\w*.*document|بحث.*مستند
+workspace-basics:0:1-2 - switch.*(organi.ation|branch|tenant)|changer.*(agence|organisation)|تبديل.*(فرع|مؤسسة)
+global-settings:0:1 - smtp|mail relay|relais de messagerie|ترحيل البريد
+global-settings:0 - global settings|parametres globaux|اعدادات عامة|شعار|logo|app icon
+notification-settings:0 - email alert|email notification|notification.*mail|alerte.*(courriel|mail)|تنبيهات البريد|اشعارات البريد
+team-chat:0 - team ?chat|send a message|messagerie|discuter|discussion|محادثة الفريق|دردشة
+executive-dashboard:0 - executive dashboard|tableau de bord executif|لوحة المعلومات التنفيذية
+role-dashboard:0 - role dashboard|tableau de bord par role|لوحة معلومات الدور
+live-operations:0 - live operations|operations en direct|عمليات مباشرة
+ai-forecasting:0 - forecast|prevision|تنبؤ|توقعات
+operations-agents:0:1-3 transport.create draft.*delay|delay.*message|مسودة.*تاخير|brouillon.*retard
+operations-agents:0 - agent proposal|operations agent|assistant approval|proposition.*agent|agents operationnels|وكلاء العمليات|مقترح الوكيل
+compliance-safety:0 - compliance|driver safety|conformite|امتثال|سلامة السائق
+lifecycle-costs:0 - lifecycle cost|life cycle cost|cout.*cycle de vie|تكلفة دورة الحياة
+partner-access:0 iam-manager partner access|acces partenaire|وصول الشريك
+carrier-network:2 - tender|appel d offres|مناقصة
+carrier-network:1 - carrier network|onboard.*carrier|reseau de transporteurs|شبكة الناقلين
+number-series:0 settings.configure number series|numbering|numerotation|تسلسل الارقام
+system-health:0 - system health|sante du systeme|صحة النظام
+workspace-basics:2 - filter.*grid|sort.*column|filtrer.*tableau|تصفية الجدول
+workspace-basics:3 - email settings|change.*email address|adresse e mail|اعدادات البريد
+tracking:3 transport.update partial delivery|livraison partielle|تسليم جزئي
+settlements:2:2 finance.approve approv\w*.*settlement|approuv\w*.*reglement|اعتماد.*تسوية
+settlements:2:3 finance.post record.*payment|pay.*settlement|enregistrer.*paiement|تسجيل.*دفع
+customer-billing:2:p1 finance.reverse credit note|avoir|اشعار دائن
+customer-billing:2:2 finance.approve invoice approval|approbation.*facture|موافقة.*فاتورة
+customer-billing:2:3 finance.post invoice issuance|emission.*facture
+erp-retries:2 - (erp|simulat\w*).*\b(retr\w*|timeout|tentative\w*|delai)\b|(?:retry|replay|resend|relancer|renvoyer|reessayer|timeout).*erp|اعادة المحاولة|انتهاء المهلة
+erp-retries:1 - erp|محاكي
+gps-maps:1 - gps|telematics|telemetrie|خرائط|تحديد المواقع
+connector-setup:2 - connector|connecteur|موصل
+accounting-mappings:0 finance.configure accounting mapping|correspondance\w* comptable|ربط المحاسبي
+integration-center:2 - integration|outbox|تكامل
+carrier-invoice-audit:0 finance.create carrier invoice|invoice audit|facture.*transporteur|فاتورة.*ناقل|تدقيق.*فاتور(?:ة|ات)?
+proforma-invoices:0 finance.create pro ?forma|مبدئية|اولية
+tax-categories:0 settings.configure tax categor(?:y|ies)|tax element|charge code|categorie.*taxe|code de frais|فئة الضريب|فئات الضريب
+settlements:2:1 finance.view (rail|water|maritime|ferroviaire).*settle\w*|settle\w*.*(rail|water)|تسوية.*(بحري|قطار)
+settlements:1 finance.create settlement|payout|reglement|تسوية
+profitability:1 - (shipment|expedition).*profit|profit.*shipment|rentabilite.*expedition|ربحية الشحنة
+profitability:0 - profit|profitability|margin|rentabilite|marge|ربحية|هامش
+revenue-leakage:0 - leakage|fuite|تسرب
+costing:0 - job cost|cost allocation|repartition.*cout|توزيع التكاليف
+rates-contracts:1 - contract|rate card|freight rate|contrat|tarif|عقد|تعرفة
+customer-billing:2:2 finance.approve approv\w*.*invoice|approuv\w*.*facture|اعتماد.*فاتور(?:ة|ات)?|اوافق.*فاتور(?:ة|ات)?|اعتمد.*فاتور(?:ة|ات)?
+customer-billing:2:3 finance.post issu\w*.*invoice|emettre.*facture|اصدار.*فاتور(?:ة|ات)?|اصدر.*فاتور(?:ة|ات)?
+customer-billing:2:4 - print.*invoice|imprim\w*.*facture|طباعة.*فاتور(?:ة|ات)?
+customer-billing:1 finance.create invoice|billing|facture|facturation|فاتورة|فواتير|فوترة
+tyres:0:3 fleet_care.update (remove|return|stock|retirer|remettre|deposer).*\b(tyres?|tires?|pneus?)\b|(?:tyre|tire|pneu).*\b(stock|store|inventory|magasin)\b|(?:ازيل|اعيد|فك|اعادة|ازالة).*اطار|اطار.*مخز
+tyres:0:6 fleet_care.update (edit|correct|modifi\w*).*\b(tyre|tire|pneu)|تعديل.*اطار
+tyres:0:2 fleet_care.update (fit|install|monter).*\b(tyre|tire|pneu)|تركيب.*اطار
+tyres:0:4 fleet_care.update (inspect|inspection|فحص).*?(tyre|tire|pneu|اطار)
+tyres:0:5 fleet_care.update retread|rechapage|تجديد الاطار
+tyres:0:1 fleet_care.create tyre|tire|pneu|اطار
+spare-parts:1 - spare part|piece\w* de rechange|قطع الغيار
+fuel:2 fleet_care.create fuel tank|pump|cuve|pompe|خزان
+fuel:1:1-2 fleet_care.create fuel|carburant|وقود
+workshop-maintenance:0 - workshop|maintenance|job card|atelier|صيانة|ورشة
+vehicles-availability:0 fleet.create vehicle|truck|trailer|vehicule|camion|مركبة|شاحنة
+driver-workspace:1 - driver workspace|espace conducteur|مساحة السائق
+drivers:0 fleet.create driver|conducteur|chauffeur|سائق
+border-clearance:2 transport.dispatch handoff|hand off|transfer custody|transfert de garde|تسليم.*ناقل
+border-clearance:1 - customs|border|douane|frontiere|جمرك|حدود
+multimodal-journey:1 - multimodal|rail|water|maritime|ferroviaire|بحري|متعدد الوسائط
+document-intake:1:1 digital.create document intake|upload.*document|delivery note|import.*document|bon de livraison|استقبال المستند|اذن التسليم
+document-designer:0 digital.configure document designer|template|modele|قالب
+document-center:0 - document center|centre de documents|مركز المستندات
+tracking:1 - (view|find|voir|consulter|عرض).*?(pod|proof of delivery|preuve de livraison|اثبات التسليم)
+tracking:2 transport.update pod|proof of delivery|delivery proof|preuve de livraison|اثبات التسليم|اثبات التوصيل
+tracking:1 - track|suivi|suivre|تتبع|اتتبع
+routes:2 transport.update optim\w*.*stop|ترتيب.*توقف
+routes:1 - route|itineraire|مسار
+loads:1 transport.create load|consolidat|chargement|regrouper|حمولة|احمال
+trips:2 transport.dispatch dispatch|depart\w*|close.*trip|expedier|cloturer|ارسال.*رحلة|اطلاق.*رحلة|اغلاق.*رحلة
+trips:1 transport.create trip|trajet|voyage|رحلة
+projects:1 - project|job|projet|مشروع
+orders:2:1 transport.create import.*order|upload.*excel|order.*excel|import.*commande|استيراد.*طلب
+orders:0 - find.*order|recherch.*commande|البحث.*طلب
+orders:2:2 transport.update (edit|cancel|modifi\w*|annul\w*).*\b(order|commande)|تعديل.*طلب
+orders:1 transport.create order|booking|commande|طلب|طلبا|طلبات|حجز
+customer-portal:1 - customer portal|portail client|بوابة العميل
+master-data:1:1 settings.configure customer|client|عميل
+master-data:0 - master data|donnees de base|بيانات اساسية
+branches:2 iam-manager branch access|assign.*branch|acces.*agence|صلاحية الفرع
+tenant-users:0 iam-manager user|utilisateur|مستخدم
+roles:0 iam-manager role|permission|صلاحية|صلاحيات|دور
+branches:1 iam-manager branch|agence|فرع
+tenants:0 - tenant|organisation|organization|مستاجر|مؤسسة
+feature-flags:0 settings.configure feature flag|fonctionnalite|ميزة
+reports:0 - report|rapport|تقرير
+audit-trail:0 - audit trail|piste d audit|سجل التدقيق
+setup:0 settings.configure currency|timezone|time zone|date format|devise|fuseau|عملة|منطقة الزمنية
+start:1 - log in|sign in|connexion|تسجيل الدخول
+notifications:0 - notifications?|اشعارات
+ask-dyna:0 - dyna|داينا|voice assistant|assistant vocal

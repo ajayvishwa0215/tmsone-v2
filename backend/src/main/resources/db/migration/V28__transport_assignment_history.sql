@@ -1,0 +1,21 @@
+CREATE TABLE transport_assignment_changes (
+    id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+    tenant_id uuid NOT NULL,
+    branch_id uuid NOT NULL,
+    trip_id uuid NOT NULL,
+    request_key uuid NOT NULL,
+    old_vehicle_id uuid NOT NULL,
+    new_vehicle_id uuid NOT NULL,
+    old_driver_id uuid NOT NULL,
+    new_driver_id uuid NOT NULL,
+    reason varchar(2000) NOT NULL,
+    created_by uuid NOT NULL REFERENCES app_users(id),
+    created_at timestamptz NOT NULL DEFAULT now(),
+    UNIQUE (tenant_id,branch_id,trip_id,request_key),
+    CHECK (old_vehicle_id <> new_vehicle_id OR old_driver_id <> new_driver_id),
+    FOREIGN KEY (tenant_id,branch_id,trip_id) REFERENCES transport_trips (tenant_id,branch_id,id),
+    FOREIGN KEY (tenant_id,branch_id,old_vehicle_id) REFERENCES transport_resources (tenant_id,branch_id,id),
+    FOREIGN KEY (tenant_id,branch_id,new_vehicle_id) REFERENCES transport_resources (tenant_id,branch_id,id),
+    FOREIGN KEY (tenant_id,branch_id,old_driver_id) REFERENCES transport_resources (tenant_id,branch_id,id),
+    FOREIGN KEY (tenant_id,branch_id,new_driver_id) REFERENCES transport_resources (tenant_id,branch_id,id)
+);

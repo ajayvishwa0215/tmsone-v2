@@ -1,0 +1,18 @@
+.organisation-branding h3 { margin: 0 0 10px; font-size: .95rem; }
+.organisation-branding__description { margin: 0 0 12px; color: var(--rw-muted); font-size: .875rem; }
+.organisation-branding__layout { display: flex; align-items: flex-start; flex-wrap: wrap; gap: 12px; }
+.organisation-branding__preview {
+  inline-size: 84px;
+  block-size: 84px;
+  display: grid;
+  place-items: center;
+  padding: 6px;
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+  color: var(--rw-muted);
+  font-size: .75rem;
+  text-align: center;
+}
+.organisation-branding__preview img { inline-size: 100%; block-size: 100%; object-fit: contain; }
+.organisation-branding__controls { flex: 1 1 240px; min-inline-size: 0; }
+.organisation-branding__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 8px; }

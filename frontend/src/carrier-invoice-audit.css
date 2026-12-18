@@ -1,0 +1,71 @@
+.carrier-invoice-audit {
+  display: grid;
+  gap: 12px;
+  margin-block: 0 14px;
+  padding: 12px;
+  border: 1px solid var(--rw-border);
+  border-radius: 10px;
+  background: var(--rw-subtle);
+  min-inline-size: 0;
+}
+.carrier-invoice-audit h3,
+.carrier-invoice-audit h4,
+.carrier-invoice-audit__charges > p {
+  margin: 0;
+}
+.carrier-invoice-audit__charges {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+}
+.carrier-invoice-audit__charge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+}
+.carrier-invoice-audit__charge .tr-field { flex: 1 1 8rem; min-inline-size: 0; }
+.carrier-invoice-audit__result {
+  display: grid;
+  gap: 10px;
+  min-inline-size: 0;
+}
+.carrier-invoice-audit__result .table-scroll {
+  border: 1px solid var(--rw-border);
+  border-radius: 8px;
+}
+.carrier-invoice-audit__result table {
+  min-inline-size: 25rem;
+  background: var(--rw-surface);
+}
+.carrier-invoice-audit__result th,
+.carrier-invoice-audit__result td {
+  padding: 8px;
+}
+.carrier-invoice-audit__result th[scope='row'] {
+  font-weight: 550;
+  text-align: start;
+}
+.carrier-invoice-audit__result small {
+  display: block;
+  color: var(--rw-muted);
+  overflow-wrap: anywhere;
+}
+.carrier-invoice-audit__status {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  background: var(--rw-success-surface, var(--rw-subtle));
+  color: var(--rw-success);
+}
+.carrier-invoice-audit__status[data-audit-status='MISMATCH'] {
+  background: var(--rw-danger-surface, var(--rw-subtle));
+  color: var(--rw-danger);
+}
+.carrier-invoice-audit__status[data-audit-status='UNVERIFIED'] {
+  background: var(--rw-warning-surface, var(--rw-subtle));
+  color: var(--rw-warning);
+}
+.carrier-invoice-audit__acknowledge { align-items: start; }

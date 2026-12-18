@@ -1,0 +1,39 @@
+.customer-portal .customer-metric {
+  cursor: pointer;
+  text-align: start;
+}
+.customer-portal .customer-metric:hover,
+.customer-portal .customer-metric:focus-visible { border-color: var(--rw-accent); }
+.customer-portal td small {
+  display: block;
+  margin-block-start: 0.2rem;
+  color: var(--rw-muted);
+  white-space: normal;
+}
+.customer-portal .customer-activity {
+  display: grid;
+  gap: 0.65rem;
+  list-style: none;
+  margin-block: 1rem 0;
+  padding-inline-start: 0;
+}
+.customer-portal .customer-activity li {
+  border-inline-start: 2px solid var(--rw-border);
+  padding: 0.25rem 0.75rem;
+}
+.customer-portal .customer-activity time {
+  color: var(--rw-muted);
+  font-size: 0.8rem;
+  margin-inline-start: 0.65rem;
+}
+.customer-portal .customer-copy,
+.customer-portal .customer-activity p {
+  margin-block: 0.3rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.customer-portal a.secondary {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}

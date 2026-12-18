@@ -1,0 +1,315 @@
+.fleet-performance,
+.performance-report {
+  display: grid;
+  min-inline-size: 0;
+  gap: 14px;
+}
+
+.performance-filters {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) repeat(2, minmax(0, 1fr)) auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.performance-filters button {
+  min-block-size: 38px;
+}
+
+.performance-panel,
+.performance-summary {
+  min-inline-size: 0;
+  border: 1px solid var(--rw-border);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--rw-surface);
+}
+
+.performance-summary {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--rw-accent) 7%, var(--rw-surface)), var(--rw-surface));
+}
+
+.performance-summary__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 16px;
+}
+
+.performance-summary h3,
+.performance-panel h3 {
+  margin-block: 0 10px;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.performance-summary h3 {
+  margin-block-end: 4px;
+  font-size: 1.26rem;
+}
+
+.performance-note,
+.performance-id {
+  margin: 0;
+  color: var(--rw-muted);
+  font-size: .78rem;
+  overflow-wrap: anywhere;
+}
+
+.performance-periods,
+.performance-context {
+  display: grid;
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.performance-context {
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+  border-block-start: 1px solid var(--rw-border);
+  padding-block-start: 10px;
+  margin-block-start: 12px;
+}
+
+.performance-context dt,
+.performance-periods dt {
+  color: var(--rw-muted);
+  font-size: .75rem;
+  font-weight: 650;
+}
+
+.performance-context dd,
+.performance-periods dd {
+  margin: 3px 0 0;
+  font-size: .84rem;
+  overflow-wrap: anywhere;
+}
+
+.performance-context dd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.performance-context bdi {
+  padding: 3px 6px;
+  border: 1px solid var(--rw-border);
+  border-radius: 6px;
+  background: var(--rw-surface);
+}
+
+.performance-print {
+  display: block;
+  margin-block-start: 8px;
+}
+
+.performance-print-only {
+  display: none;
+}
+
+.performance-score__values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  gap: 8px 12px;
+  margin-block-end: 8px;
+}
+
+.performance-score__values > div,
+.performance-metric {
+  min-inline-size: 0;
+  border: 1px solid var(--rw-border);
+  border-radius: 8px;
+  padding: 9px 10px;
+  background: var(--rw-subtle);
+}
+
+.performance-score__values p {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 8px;
+  margin: 0;
+  font-size: .86rem;
+}
+
+.performance-score__values meter {
+  inline-size: 100%;
+  accent-color: var(--rw-accent);
+}
+
+.performance-score__values meter::-webkit-meter-optimum-value,
+.performance-score__values meter::-moz-meter-bar {
+  background: var(--rw-accent);
+}
+
+.performance-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+  gap: 8px;
+  margin: 0;
+}
+
+.performance-metric dt {
+  color: var(--rw-muted);
+  font-size: .78rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.performance-metric dd {
+  margin-inline: 0;
+}
+
+.performance-metric__value {
+  margin-block: 4px;
+  font-size: 1.1rem;
+  font-weight: 720;
+  overflow-wrap: anywhere;
+}
+
+.performance-metric__value[data-available='false'] {
+  color: var(--rw-muted);
+  font-size: .89rem;
+}
+
+.performance-exception-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-block: 8px 10px;
+}
+
+.performance-sample-notice {
+  margin: 10px 0 0;
+  padding: 8px 10px;
+  border: 1px solid var(--rw-border);
+  border-inline-start: 3px solid var(--rw-accent);
+  border-radius: 6px;
+  color: var(--rw-ink);
+  background: var(--rw-subtle);
+  font-size: .82rem;
+  overflow-wrap: anywhere;
+}
+
+.performance-sample-tag {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 5px;
+  border: 1px solid var(--rw-border);
+  border-radius: 4px;
+  color: var(--rw-muted);
+  font-size: .75rem;
+}
+
+.performance-exception-filters button[aria-pressed='true'] {
+  color: var(--rw-accent);
+  border-color: var(--rw-accent);
+  background: var(--rw-subtle);
+}
+
+.performance-exception-table :is(th, td) {
+  padding-block: 8px;
+}
+
+.performance-actions,
+.performance-coverage ul {
+  margin: 0;
+  padding-inline-start: 1.35rem;
+}
+
+.performance-actions li + li,
+.performance-coverage li + li {
+  margin-block-start: 6px;
+}
+
+.performance-coverage summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.performance-coverage ul {
+  margin-block-start: 10px;
+  color: var(--rw-muted);
+  font-size: .82rem;
+}
+
+@media (max-width: 660px) {
+  .performance-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .performance-filters > label:first-child {
+    grid-column: 1 / -1;
+  }
+  .performance-summary__heading {
+    display: grid;
+    gap: 10px;
+  }
+  .performance-periods {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  .app:has(.entry-drawer[open] .performance-report) {
+    --rw-surface: #fff;
+    --rw-subtle: #f5f7fa;
+    --rw-ink: #17243a;
+    --rw-muted: #526884;
+    --rw-border: #dce5f1;
+    --rw-accent: #465e89;
+    display: block;
+    min-block-size: 0;
+    background: #fff;
+  }
+  .app:has(.entry-drawer[open] .performance-report) > .main {
+    inline-size: auto !important;
+    margin-inline: 0 !important;
+  }
+  .entry-drawer[open]:has(.performance-report) {
+    block-size: auto;
+    inline-size: auto;
+    max-block-size: none;
+    max-inline-size: none;
+  }
+  .fleet-performance,
+  .performance-report {
+    display: block;
+    color: #17243a;
+    font-size: 10pt;
+    background: #fff;
+  }
+  .fleet-performance .performance-print-only {
+    display: block;
+    margin: 0 0 8px;
+  }
+  .fleet-performance .performance-filters,
+  .fleet-performance .performance-coverage {
+    display: none;
+  }
+  .performance-panel,
+  .performance-summary,
+  .performance-exception-table tr {
+    break-inside: avoid;
+  }
+  .performance-panel,
+  .performance-summary {
+    margin-block-end: 8px;
+    padding: 10px;
+    background: #fff;
+  }
+  .performance-panel:has(.performance-exception-table) {
+    break-inside: auto;
+  }
+  .performance-panel h3 {
+    break-after: avoid;
+  }
+  .performance-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .performance-metric {
+    padding: 6px 8px;
+  }
+  .performance-exception-table {
+    overflow: visible;
+  }
+}

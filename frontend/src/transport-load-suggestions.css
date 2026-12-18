@@ -1,0 +1,43 @@
+.load-suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+  gap: 12px;
+  margin-block-start: 12px;
+}
+
+.load-suggestion-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.load-suggestion-card > h3 {
+  margin-block: 0 4px;
+}
+
+.load-suggestion-service {
+  margin: 0;
+  color: var(--rw-muted, #526780);
+  font-size: .82rem;
+}
+
+.load-suggestion-card .tr-facts {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+}
+
+.load-suggestion-orders > summary {
+  cursor: pointer;
+  color: var(--rw-accent, #1458ad);
+  font-weight: 650;
+}
+
+.load-suggestion-orders > ul {
+  max-block-size: 14rem;
+  overflow-y: auto;
+}
+
+.load-suggestion-card > .tr-actions {
+  margin-block-start: auto;
+}

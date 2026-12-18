@@ -1,0 +1,81 @@
+map $uri $tmsone_access_logging {
+    default 1;
+    ~^/api/v1/auth/sso/callback/ 0;
+}
+map $uri $tmsone_referrer_policy {
+    default same-origin;
+    ~^/api/v1/auth/sso/callback/ no-referrer;
+}
+
+server {
+    listen ${FRONTEND_PORT} ssl;
+    error_log /dev/stderr ${NGINX_LOG_LEVEL};
+    server_name _;
+    server_tokens off;
+    root /usr/share/nginx/html;
+    ssl_certificate /run/tmsone-tls/tls.crt;
+    ssl_certificate_key /run/tmsone-tls/tls.key;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    client_max_body_size 9m;
+    access_log /dev/stdout combined if=$tmsone_access_logging;
+
+    add_header Strict-Transport-Security "max-age=31536000" always;
+    add_header X-Content-Type-Options nosniff always;
+    add_header X-Frame-Options DENY always;
+    add_header Referrer-Policy $tmsone_referrer_policy always;
+    add_header Content-Security-Policy "default-src 'self'; script-src 'self'; worker-src 'self'; connect-src 'self' https://tiles.openfreemap.org; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://tiles.openfreemap.org; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" always;
+
+    location = /healthz { access_log off; return 200 "ok"; }
+    location /api/ {
+        proxy_pass http://tmsone-api:${API_PORT};
+        proxy_http_version 1.1;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_set_header X-Forwarded-Host $host;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Port "";
+        proxy_set_header X-Forwarded-Prefix "";
+        proxy_set_header X-Forwarded-Ssl "";
+        proxy_set_header Forwarded "";
+        proxy_read_timeout 300s;
+        proxy_buffering off;
+    }
+
+    # Only the empty reader shell lives here. Content and images require API authorization.
+    location ^~ /help/user-manual/screens/ { return 404; }
+    location /help/user-manual/ {
+        auth_request /api/v1/manual/en/topics;
+        error_page 401 403 = @manual_signin;
+        expires -1;
+        try_files $uri $uri/index.html =404;
+    }
+    location @manual_signin {
+        absolute_redirect off;
+        return 302 /;
+    }
+
+    location /assets/ {
+        try_files $uri =404;
+        expires 1y;
+    }
+
+    location = /manifest.webmanifest {
+        default_type application/manifest+json;
+        try_files $uri =404;
+        expires -1;
+    }
+
+    location = /service-worker.js {
+        try_files $uri =404;
+        expires -1;
+    }
+
+    location = /index.html {
+        expires -1;
+    }
+
+    location / {
+        try_files $uri /index.html;
+    }
+}

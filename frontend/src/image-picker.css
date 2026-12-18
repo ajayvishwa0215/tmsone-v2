@@ -1,0 +1,22 @@
+.image-picker {
+  min-inline-size: 0;
+  padding: 12px 14px;
+  border: 1px dashed var(--rw-border);
+  border-radius: 10px;
+  background: var(--rw-surface);
+  overflow-wrap: anywhere;
+}
+
+.image-picker[data-dragging='true'] {
+  border-color: var(--rw-accent);
+  background: var(--rw-subtle);
+}
+
+.image-picker__instructions,
+.image-picker__hint {
+  margin: 0 0 6px;
+}
+
+.image-picker__instructions { font-weight: 650; }
+.image-picker__hint { color: var(--rw-muted); font-size: .85rem; }
+.image-picker .small-button { margin-block-start: 4px; }

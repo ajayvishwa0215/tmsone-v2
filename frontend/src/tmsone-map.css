@@ -1,0 +1,59 @@
+.tmsone-map {
+  display: grid;
+  min-inline-size: 0;
+  gap: .55rem;
+}
+.tmsone-map-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem .8rem;
+}
+.tmsone-map-view,
+.tmsone-map-note,
+.tmsone-map-attribution {
+  margin: 0;
+  color: var(--rw-muted, #536983);
+  font-size: .8rem;
+}
+.tmsone-map-view {
+  font-weight: 650;
+}
+.tmsone-map-frame {
+  position: relative;
+  min-inline-size: 0;
+  overflow: hidden;
+  border: 1px solid var(--rw-border, #dbe5ee);
+  border-radius: 10px;
+  background: #edf3f7;
+}
+.tmsone-map-frame > .tmsone-map-note {
+  position: absolute;
+  inset-block-start: 1rem;
+  inset-inline-start: 1rem;
+  color: #263e57;
+  pointer-events: none;
+}
+.tmsone-map-canvas {
+  block-size: clamp(16rem, 40vh, 25rem);
+  inline-size: 100%;
+  direction: ltr;
+}
+.tmsone-map-positions {
+  min-inline-size: 0;
+  font-size: .8rem;
+}
+.tmsone-map-positions ul {
+  display: flex;
+  flex-wrap: wrap;
+  max-block-size: 10rem;
+  overflow: auto;
+  gap: .35rem;
+  padding-inline-start: 0;
+  margin-block: .5rem 0;
+  list-style: none;
+}
+.tmsone-map-attribution a {
+  color: var(--rw-accent, #165bba);
+}

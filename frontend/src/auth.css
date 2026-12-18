@@ -1,0 +1,18 @@
+.auth-screen{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 20% 5%,#d9ecff,transparent 35%),linear-gradient(135deg,#eff4fb,#f8fbff)}
+.login-card{width:min(430px,100%);background:white;border:1px solid #e0e8f2;border-radius:20px;padding:32px;box-shadow:0 24px 70px #17365a1a;display:flex;flex-direction:column;align-items:stretch}
+.login-card>.brand-mark{margin:0 auto 12px}.login-card h1{text-align:center;font:800 27px Manrope;margin:8px 0}.login-card>p{text-align:center;color:#70819c;font-size:13px;margin:0 0 24px}
+.login-card>label{font-size:11px;color:#526784;font-weight:700;margin:10px 0}.login-card>label .field{display:block;margin-top:7px}.login-submit{margin-top:12px;padding:13px}
+.login-card > .tr-field .field { margin-block-start: 0; }
+.eyebrow-dark{text-align:center;color:#4180c5;letter-spacing:1.4px;font-size:10px;font-weight:800}.login-card>small{text-align:center;color:#8796aa;font-size:10px;margin-top:16px}.login-error{padding:10px;border-radius:8px;background:#fff0f0;color:#bd3f45;font-size:11px}
+.language-link{border:0;background:none;color:#225ca6;font-weight:700;margin:8px auto 0}.signout{white-space:nowrap}
+
+.member-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+@media (max-width: 850px) {
+  .nav-item:not(.selected) { display: flex; }
+  .scope.branch { display: flex; }
+  .topbar .scope { flex: 1; min-width: 0; }
+  .topbar .global-search { display: none; }
+}
+@media (max-width: 550px) {
+  .topbar .user .avatar { display: none; }
+}

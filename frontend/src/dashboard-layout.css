@@ -1,0 +1,9 @@
+.dashboard-layout,
+.dashboard-layout-charts,
+.dashboard-layout-chart {
+  min-inline-size: 0;
+}
+
+.dashboard-layout-chart {
+  display: grid;
+}

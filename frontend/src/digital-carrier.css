@@ -1,0 +1,12 @@
+.carrier-network .carrier-tabs { display:flex; flex-wrap:wrap; gap:.7rem; }
+.carrier-network .carrier-filter { margin-block-end: .75rem; }
+.carrier-network table td { vertical-align: top; }
+.carrier-network table td small { display:block; color:var(--muted,#607089); margin-block-start:.2rem; white-space:normal; }
+.carrier-network table .text-button { text-align:start; }
+.carrier-network .carrier-checks { border:1px solid var(--line,#e1e8f1); border-radius:.6rem; padding:.6rem .8rem; display:flex; gap:.65rem 1rem; flex-wrap:wrap; }
+.carrier-network .carrier-checks label { display:inline-flex; align-items:center; gap:.45rem; }
+.carrier-network .carrier-chip[data-status="ACTIVE"], .carrier-network .carrier-chip[data-status="AWARDED"],
+.carrier-network .carrier-chip[data-status="ACCEPT"], .carrier-network .carrier-chip[data-status="SETTLED"] { background:#dff7ec; color:#14553b; }
+.carrier-network .carrier-chip[data-status="EXPIRED"], .carrier-network .carrier-chip[data-status="REVOKED"],
+.carrier-network .carrier-chip[data-status="SUSPENDED"], .carrier-network .carrier-chip[data-status="DECLINE"] { background:#fff0ec; color:#8d341c; }
+.carrier-network .tr-panel h3 { margin-block:1.1rem .5rem; font-size:.95rem; }

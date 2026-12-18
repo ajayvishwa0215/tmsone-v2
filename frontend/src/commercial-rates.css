@@ -1,0 +1,60 @@
+.rate-table {
+  overflow-x: auto;
+}
+
+.rate-table table {
+  min-width: 730px;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rate-table th,
+.rate-table td {
+  text-align: start;
+  border-block-end: 1px solid var(--rw-border, #e0e8f0);
+}
+
+.rate-status[data-status='ACTIVE'] {
+  background: #e3f5ed;
+  color: #0a6046;
+}
+
+.rate-status[data-status='IN_REVIEW'] {
+  background: #fff0d6;
+  color: #804900;
+}
+
+.rate-status:is([data-status='SUSPENDED'], [data-status='EXPIRED']) {
+  background: #fbeeee;
+  color: #9b262f;
+}
+
+.rate-charge-fields,
+.rate-action {
+  padding: 12px;
+  border: 1px solid #e0e8f0;
+  border-radius: 10px;
+}
+
+.rate-charge-fields summary {
+  cursor: pointer;
+  font-weight: 650;
+}
+
+.rate-charge-fields p,
+.rate-action {
+  margin-block-start: 12px;
+}
+
+.rate-timeline {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  font-size: 13px;
+}
+
+.rate-timeline li {
+  border-inline-start: 3px solid #c1d9f7;
+  padding: 6px 10px;
+}

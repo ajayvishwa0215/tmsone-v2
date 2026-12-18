@@ -1,0 +1,140 @@
+.ct-role-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 2.35fr) minmax(0, 1fr);
+  align-items: start;
+  gap: .9rem;
+}
+
+.ct-role-overview > * { min-inline-size: 0; }
+.ct-role-overview .ct-insight-card .panel-head h2 { line-height: 1.4; }
+.ct-role-overview .ct-insight-card button { max-inline-size: 100%; }
+
+.ct-role-chart {
+  container: ct-role-chart / inline-size;
+  color: var(--rw-ink);
+}
+
+.ct-role-chart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  flex-wrap: wrap;
+  gap: .7rem 1rem;
+  margin-block-end: 1rem;
+}
+
+.ct-role-chart__header h2 {
+  margin: 0;
+  font: inherit;
+  font-size: 1.1rem;
+  font-weight: 730;
+  line-height: 1.35;
+}
+
+.ct-role-chart__header p {
+  margin: .3rem 0 0;
+  color: var(--rw-muted);
+  font-size: .85rem;
+  line-height: 1.5;
+}
+
+.ct-role-chart__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(12rem, 1fr);
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.ct-role-chart__bars,
+.ct-role-chart__severity-legend {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ct-role-chart__bars { display: grid; align-content: start; gap: .3rem; }
+.ct-role-chart__bars li { min-inline-size: 0; }
+
+.ct-role-chart__bar {
+  --ct-role-series: var(--rw-accent);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .35rem .6rem;
+  inline-size: 100%;
+  min-block-size: 44px;
+  padding: .5rem .65rem;
+  border: 1px solid transparent;
+  border-radius: .6rem;
+  background: transparent;
+  color: var(--rw-ink);
+  text-align: start;
+  font: inherit;
+  font-size: .85rem;
+}
+
+.ct-role-chart__bar strong { font-variant-numeric: tabular-nums; }
+.ct-role-chart__bar[data-group='OPERATIONS'] { --ct-role-series: #c56c42; }
+.ct-role-chart__bar[data-group='COMMERCIAL'] { --ct-role-series: #188982; }
+.ct-role-chart__bar:hover,
+.ct-role-chart__bar[aria-pressed='true'] { background: var(--rw-hover); border-color: var(--rw-border); }
+.ct-role-chart__bar[aria-pressed='true'] { box-shadow: inset 0 0 0 1px var(--ct-role-series); }
+.ct-workspace .ct-role-chart__bar:focus-visible { outline-color: var(--rw-accent); outline-offset: 1px; }
+
+.ct-role-chart__track {
+  grid-column: 1 / -1;
+  display: flex;
+  block-size: .55rem;
+  overflow: hidden;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--rw-border) 47%, var(--rw-surface));
+}
+
+.ct-role-chart__track > i {
+  display: block;
+  border-radius: inherit;
+  background: linear-gradient(to right, var(--ct-role-series), color-mix(in srgb, var(--ct-role-series) 75%, #ffffff));
+  transition: inline-size 220ms ease;
+}
+
+.ct-role-chart__summary {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: .65rem;
+  min-inline-size: 0;
+  padding: .9rem;
+  border: 1px solid var(--rw-border);
+  border-radius: .8rem;
+  background: radial-gradient(ellipse at top right, color-mix(in srgb, var(--rw-accent) 14%, transparent), transparent 74%), var(--rw-subtle);
+}
+
+.ct-role-chart__summary h3 { margin: 0; font-size: .86rem; }
+.ct-role-chart__summary .ct-role-chart__total { margin: .35rem 0 0; color: var(--rw-muted); font-size: .78rem; }
+.ct-role-chart__total strong { color: var(--rw-ink); font-size: 2.1rem; font-weight: 780; line-height: 1; font-variant-numeric: tabular-nums; }
+.ct-role-chart__severity-strip { display: flex; gap: 2px; inline-size: 100%; block-size: .5rem; overflow: hidden; border-radius: 99px; }
+.ct-role-chart [data-level='CRITICAL'] { --ct-severity-color: #c34c61; }
+.ct-role-chart [data-level='HIGH'] { --ct-severity-color: #bf772d; }
+.ct-role-chart [data-level='MEDIUM'] { --ct-severity-color: #3981af; }
+.ct-role-chart__severity-strip > span,
+.ct-role-chart__severity-legend li::before { background: var(--ct-severity-color); }
+.ct-role-chart__severity-legend { inline-size: 100%; display: grid; gap: .35rem; }
+.ct-role-chart__severity-legend > li { display: flex; align-items: center; gap: .45rem; color: var(--rw-muted); font-size: .8rem; }
+.ct-role-chart__severity-legend strong { margin-inline-start: auto; color: var(--rw-ink); }
+.ct-role-chart__severity-legend li::before { content: ''; inline-size: .48rem; block-size: .48rem; border-radius: 50%; }
+.ct-role-chart__summary .secondary { margin-block-start: .15rem; }
+.ct-role-chart__sample { margin: 0; color: var(--rw-muted); font-size: .78rem; }
+.ct-role-chart__empty { margin: 0; padding: 1rem; border: 1px dashed var(--rw-border); border-radius: .65rem; color: var(--rw-muted); }
+.ct-exception-target.ct-role-exception-target { scroll-margin-block-start: 115px; }
+
+@container tmsone-content (max-width: 780px) {
+  .ct-role-overview { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container ct-role-chart (max-width: 515px) {
+  .ct-role-chart__body { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ct-role-chart__track > i { transition: none; }
+}

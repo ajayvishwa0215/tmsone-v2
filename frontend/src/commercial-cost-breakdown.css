@@ -1,0 +1,111 @@
+.commercial-cost-breakdown .cost-breakdown-total {
+  display: grid;
+  gap: 2px;
+  min-inline-size: max-content;
+  color: var(--rw-muted);
+  font-size: .82rem;
+  padding: 6px 10px;
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+}
+
+.commercial-cost-breakdown .cost-breakdown-total strong {
+  color: var(--rw-ink);
+  font-size: 1.14rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.commercial-cost-breakdown .cost-breakdown-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 14px 23px;
+  list-style: none;
+  margin-block: 2px 0;
+  padding: 0;
+}
+
+.commercial-cost-breakdown .cost-breakdown-category {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  min-inline-size: 0;
+  padding: 11px 13px;
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+}
+
+.commercial-cost-breakdown .cost-breakdown-link {
+  background: var(--rw-surface);
+  font-family: inherit;
+  cursor: pointer;
+  text-align: start;
+}
+
+.commercial-cost-breakdown .cost-breakdown-category { color: var(--rw-ink); }
+.commercial-cost-breakdown .cost-breakdown-link:hover { background: var(--rw-hover); border-color: var(--rw-accent); }
+.commercial-cost-breakdown .cost-breakdown-link:focus-visible { outline: 2px solid var(--rw-accent); outline-offset: 2px; }
+
+.commercial-cost-breakdown .cost-breakdown-category-caption {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-block-end: 9px;
+}
+
+.commercial-cost-breakdown .cost-breakdown-category-caption small {
+  color: var(--rw-muted);
+}
+
+.commercial-cost-breakdown .cost-breakdown-amount {
+  display: inline-flex;
+  gap: 7px;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+}
+
+.commercial-cost-breakdown .cost-breakdown-track {
+  display: block;
+  block-size: 7px;
+  background: var(--rw-border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.commercial-cost-breakdown .cost-breakdown-track span {
+  display: block;
+  block-size: 100%;
+  border-radius: inherit;
+  background: var(--rw-accent);
+}
+
+.commercial-cost-breakdown [data-credit='true'] .cost-breakdown-track span {
+  background: var(--rw-success, #167564);
+}
+
+.cost-breakdown-drill-context {
+  margin-block-end: 13px;
+  padding: 11px 13px;
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+  background: var(--rw-subtle);
+}
+.cost-breakdown-drill-context dl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 18px;
+  margin: 0;
+}
+.cost-breakdown-drill-context dt { color: var(--rw-muted); font-size: .8rem; }
+.cost-breakdown-drill-context dd { margin: 2px 0 0; color: var(--rw-ink); font-weight: 650; }
+
+@media (forced-colors: active) {
+  .commercial-cost-breakdown .cost-breakdown-track {
+    outline: 1px solid CanvasText;
+  }
+  .commercial-cost-breakdown .cost-breakdown-track span {
+    background: Highlight;
+    forced-color-adjust: none;
+  }
+}

@@ -1,0 +1,209 @@
+.tyre-workspace .tr-panel { min-width: 0; }
+
+.tyre-editor .tyre-selector,
+.tyre-workspace .tyre-selector {
+  max-width: 520px;
+  margin-block: 12px;
+}
+
+.tyre-checkbox {
+  min-height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  max-width: max-content;
+  padding: 5px 0;
+  font-size: 13px;
+  color: var(--rw-ink, #263c58);
+}
+
+.tyre-checkbox input { accent-color: var(--rw-accent, #1765bc); }
+.tyre-table td { vertical-align: top; min-width: 85px; }
+.tyre-table td button { white-space: nowrap; }
+.tyre-scroll-target { scroll-margin-block-start: 20px; }
+.tyre-scroll-target:empty { display: none; }
+.tyre-record-actions { margin-block: 10px; }
+
+.tyre-due {
+  display: block;
+  color: #854506;
+  margin-block-start: 5px;
+  font-weight: 650;
+}
+
+.tyre-badge[data-status='FITTED'] { color: #0b6448; background: #e8f5ef; }
+.tyre-badge[data-status='RETREAD'] { color: #814800; background: #fff2d7; }
+.tyre-badge[data-status='DISPOSED'] { color: #613d46; background: #f5edf2; }
+
+.tyre-fitment-board {
+  display: grid;
+  align-items: start;
+  gap: 16px;
+  margin-block-start: 12px;
+}
+
+.tyre-fitment-assets { min-inline-size: 0; }
+
+@media (min-width: 1050px) {
+  .tyre-fitment-board[data-tools='true'] { grid-template-columns: minmax(0, 1fr) minmax(12.5rem, 24%); }
+}
+
+.tyre-layout-selectors,
+.tyre-layout-assembly {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+}
+
+.tyre-layout-selectors { margin-block-end: 10px; max-inline-size: 56rem; }
+.tyre-layout-selectors .field { min-inline-size: 0; max-inline-size: 100%; }
+
+.tyre-layout-assembly > div {
+  padding: 12px;
+  border: 1px solid var(--rw-border, #dce5f1);
+  border-radius: 12px;
+  min-inline-size: 0;
+}
+
+.tyre-layout-assembly h3 {
+  margin: 0;
+  color: var(--rw-ink, #17243a);
+  font-size: .95rem;
+  overflow-wrap: anywhere;
+}
+
+.tyre-layout {
+  --wheel-surface: var(--rw-surface, #fff);
+  --wheel-border: var(--rw-border, #d8e1ec);
+  --wheel-focus: var(--rw-accent, #1765bc);
+  display: grid;
+  gap: 12px;
+  inline-size: min(100%, 41rem);
+  margin: 14px 0 0;
+  min-inline-size: 0;
+}
+
+.tyre-layout figcaption {
+  color: var(--rw-muted, #526884);
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.tyre-chassis {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  gap: 8px;
+  padding: 12px;
+  max-block-size: 32rem;
+  overflow: auto;
+  scrollbar-gutter: stable both-edges;
+  border: 1px solid var(--wheel-border);
+  border-radius: 12px;
+  background: var(--rw-subtle, #f6f8fb);
+}
+
+.tyre-chassis::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 38px 32% 10px;
+  border: 1px solid var(--wheel-border);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--wheel-border) 45%, var(--wheel-surface));
+}
+
+.tyre-chassis[data-kind='TRAILER']::before { inset-inline: 23%; border-radius: 5px; }
+.tyre-chassis[data-kind='TRAILER'] .tyre-cab { border-radius: 5px; border-block-end-width: 1px; }
+
+.tyre-chassis-front {
+  display: grid;
+  grid-template-columns: 1fr minmax(44px, 22%) 1fr;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+  color: var(--rw-muted, #526884);
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+.tyre-cab {
+  padding: 7px 2px 5px;
+  border: 1px solid var(--wheel-focus);
+  border-block-end: 4px solid var(--wheel-focus);
+  border-radius: 16px 16px 5px 5px;
+  background: var(--rw-selected, #e8f2ff);
+  color: var(--wheel-focus);
+}
+
+.tyre-axle {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(34px, .75fr) repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  column-gap: 5px;
+  min-inline-size: 0;
+}
+
+.tyre-axle::before {
+  content: '';
+  position: absolute;
+  inset: calc(50% - 2px) 4% auto;
+  block-size: 4px;
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--wheel-border) 65%, var(--wheel-focus));
+}
+
+.tyre-axle-label {
+  grid-area: 1 / 3;
+  z-index: 1;
+  place-self: center;
+  padding: 3px 2px;
+  text-align: center;
+  border: 1px solid var(--wheel-border);
+  border-radius: 4px;
+  background: var(--wheel-surface);
+  color: var(--rw-ink, #17243a);
+  font-size: .68rem;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.tyre-axle .tyre-wheel { grid-row: 1; z-index: 1; }
+
+.tyre-other-wheels {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(115px, 100%), 1fr));
+  gap: 6px;
+}
+
+.tyre-wheel {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  min-inline-size: 0;
+  min-block-size: 52px;
+  padding: 4px;
+  border: 1px dashed color-mix(in srgb, var(--wheel-border) 62%, var(--rw-muted, #526884));
+  border-radius: 9px;
+  background: var(--wheel-surface);
+  color: var(--rw-ink, #17243a);
+  font: inherit;
+  font-size: .72rem;
+  line-height: 1.15;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.tyre-wheel-label { font-weight: 700; }
+.tyre-wheel-status { color: var(--rw-muted, #526884); font-size: .68rem; }
+.tyre-wheel-serial { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tyre-wheel[data-fitted='true'] { border-style: solid; border-color: var(--wheel-focus); background: var(--rw-selected, #e8f2ff); }
+.tyre-wheel[data-fitted='true'] .tyre-wheel-status { color: var(--wheel-focus); font-weight: 700; }
+.tyre-wheel[data-selected='true'] { outline: 2px solid var(--wheel-focus); outline-offset: -2px; }
+button.tyre-wheel:hover:not(:disabled) { cursor: pointer; background: var(--rw-hover, #f1f6fc); border-color: var(--wheel-focus); }
+button.tyre-wheel[draggable='true']:hover { cursor: grab; }
+button.tyre-wheel[draggable='true']:active { cursor: grabbing; }
+.tyre-wheel[data-tyre-drop='ready'] { border-style: dashed; border-color: var(--wheel-focus); background: var(--rw-selected, #e8f2ff); }
+button.tyre-wheel:focus-visible { outline: 2px solid var(--wheel-focus); outline-offset: 2px; }
+.tyre-editor fieldset { min-inline-size: 0; }

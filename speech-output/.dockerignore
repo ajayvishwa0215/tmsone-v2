@@ -1,0 +1,8 @@
+**
+!*.py
+!VOICE-NOTICES.md
+.env*
+**/.env*
+**/*.pem
+**/*.key
+

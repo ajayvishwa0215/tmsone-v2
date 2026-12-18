@@ -1,0 +1,543 @@
+[
+  {
+    "id": "start",
+    "seconds": 14,
+    "transcript": [
+      "Choisissez votre langue sur la page de connexion.",
+      "Saisissez votre identifiant et votre mot de passe, puis connectez-vous.",
+      "Vérifiez l’organisation et l’agence avant de commencer."
+    ]
+  },
+  {
+    "id": "workspace-basics",
+    "seconds": 14,
+    "transcript": [
+      "Ouvrez la recherche en haut de la page.",
+      "Tapez une partie du numéro de commande et consultez les documents.",
+      "Sélectionnez le résultat avec les flèches et appuyez sur Entrée."
+    ]
+  },
+  {
+    "id": "orders",
+    "seconds": 22,
+    "transcript": [
+      "Créez une commande, sélectionnez le client et saisissez sa référence.",
+      "Choisissez un itinéraire enregistré et vérifiez les horaires.",
+      "Saisissez la marchandise, le poids, le matériel et le tarif convenu.",
+      "Enregistrez le brouillon. Vérifiez les détails avant de confirmer."
+    ]
+  },
+  {
+    "id": "projects",
+    "seconds": 13,
+    "transcript": [
+      "Dans Projets, créez un projet et choisissez le client.",
+      "Indiquez les dates de réservation et les références de l’envoi.",
+      "Enregistrez le projet et sélectionnez-le pour la première mission."
+    ]
+  },
+  {
+    "id": "document-intake",
+    "seconds": 14,
+    "transcript": [
+      "Choisissez l’onglet correspondant au type de fichier.",
+      "Importez le fichier, puis lancez la lecture du document.",
+      "Ouvrez la vérification et comparez chaque champ à l’original."
+    ]
+  },
+  {
+    "id": "customer-portal",
+    "seconds": 15,
+    "transcript": [
+      "Créez une demande avec votre référence et les deux sites.",
+      "Précisez les horaires de collecte et de livraison ainsi que la marchandise.",
+      "Enregistrez un brouillon, vérifiez-le et soumettez-le pour examen."
+    ]
+  },
+  {
+    "id": "loads",
+    "seconds": 13,
+    "transcript": [
+      "Repérez les commandes compatibles à planifier.",
+      "Créez un chargement et comparez son poids à la capacité du véhicule.",
+      "Enregistrez le chargement, puis ouvrez-le pour créer un trajet."
+    ]
+  },
+  {
+    "id": "routes",
+    "seconds": 16,
+    "transcript": [
+      "Choisissez un trajet et vérifiez le départ et le dernier rendez-vous.",
+      "Définissez l’objectif d’optimisation et ajoutez un itinéraire.",
+      "Calculez et comparez les itinéraires. Retenez celui qui respecte le créneau."
+    ]
+  },
+  {
+    "id": "trips",
+    "seconds": 14,
+    "transcript": [
+      "Ouvrez la fiche du trajet et vérifiez les commandes liées.",
+      "Vérifiez le conducteur, le véhicule et le départ.",
+      "Contrôlez l’ordre des arrêts et résolvez les alertes avant le départ."
+    ]
+  },
+  {
+    "id": "tracking",
+    "seconds": 15,
+    "transcript": [
+      "Retrouvez l’envoi et ouvrez le suivi de la commande.",
+      "Vérifiez les étapes et la dernière mise à jour du trajet.",
+      "À la livraison, joignez le justificatif signé et enregistrez les détails."
+    ]
+  },
+  {
+    "id": "driver-workspace",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez le trajet attribué et vérifiez le véhicule et les arrêts.",
+      "Acceptez le trajet et effectuez le contrôle avant de vous enregistrer.",
+      "Démarrez le trajet et signalez votre arrivée à chaque arrêt."
+    ]
+  },
+  {
+    "id": "border-clearance",
+    "seconds": 15,
+    "transcript": [
+      "Enregistrez l’arrivée au poste frontière et le passage.",
+      "En cas de blocage douanier, indiquez le motif et attendez la mainlevée.",
+      "Enregistrez la mainlevée, puis continuez ou consignez le transfert."
+    ]
+  },
+  {
+    "id": "multimodal-journey",
+    "seconds": 16,
+    "transcript": [
+      "Ouvrez l’envoi dans le suivi et planifiez un trajet multimodal.",
+      "Choisissez le rail ou la voie d’eau, définissez les terminaux et enregistrez.",
+      "Consignez les transferts et la livraison sous la même référence."
+    ]
+  },
+  {
+    "id": "customer-billing",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez les factures clients et repérez les commandes livrées à facturer.",
+      "Créez une facture pour un client et vérifiez les commandes retenues.",
+      "Vérifiez les frais et les taxes dans l’aperçu avant d’enregistrer le brouillon."
+    ]
+  },
+  {
+    "id": "proforma-invoices",
+    "seconds": 15,
+    "transcript": [
+      "Dans Factures pro forma, créez une pro forma.",
+      "Choisissez le client et les commandes livrées. Vérifiez les totaux et enregistrez.",
+      "Convertissez la pro forma en brouillon de facture à vérifier."
+    ]
+  },
+  {
+    "id": "carrier-invoice-audit",
+    "seconds": 15,
+    "transcript": [
+      "Associez la facture du transporteur au trajet livré.",
+      "Saisissez les frais annexes et lancez le contrôle de la facture.",
+      "Comparez tarif, carburant, suppléments et preuve de livraison avant règlement."
+    ]
+  },
+  {
+    "id": "settlements",
+    "seconds": 15,
+    "transcript": [
+      "Créez un règlement pour le trajet terminé.",
+      "Choisissez le conducteur ou le transporteur et vérifiez le montant dû.",
+      "Demandez la validation. Enregistrez séparément le paiement et sa référence."
+    ]
+  },
+  {
+    "id": "costing",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez le registre des coûts et définissez la période.",
+      "Choisissez un trajet ou un véhicule, puis appliquez le filtre.",
+      "Ouvrez les écritures sources pour vérifier la répartition des dépenses."
+    ]
+  },
+  {
+    "id": "profitability",
+    "seconds": 15,
+    "transcript": [
+      "Sélectionnez la période et regroupez les résultats par envoi.",
+      "Lancez le rapport et comparez les revenus facturés aux coûts des étapes.",
+      "Vérifiez la marge et les éventuels doublons dans les justificatifs."
+    ]
+  },
+  {
+    "id": "revenue-leakage",
+    "seconds": 14,
+    "transcript": [
+      "Exécutez le rapport pour la période de service souhaitée.",
+      "Filtrez les anomalies par type et vérifiez le montant à risque.",
+      "Ouvrez la source pour identifier les frais ou justificatifs manquants."
+    ]
+  },
+  {
+    "id": "reports",
+    "seconds": 15,
+    "transcript": [
+      "Recherchez un rapport dans le catalogue.",
+      "Ouvrez-le et précisez la période et les filtres.",
+      "Exécutez-le. Pour un grand volume, lancez-le en arrière-plan et consultez l’historique."
+    ]
+  },
+  {
+    "id": "executive-dashboard",
+    "seconds": 13,
+    "transcript": [
+      "Vérifiez l’agence et actualisez le tableau de bord.",
+      "Comparez les trajets en cours aux camions disponibles.",
+      "Ouvrez les anomalies pour identifier les priorités."
+    ]
+  },
+  {
+    "id": "role-dashboard",
+    "seconds": 14,
+    "transcript": [
+      "Sélectionnez un rôle pour adapter le tableau de bord.",
+      "Vérifiez les indicateurs et les anomalies urgentes de ce rôle.",
+      "Affichez toutes les anomalies pour voir la liste complète."
+    ]
+  },
+  {
+    "id": "live-operations",
+    "seconds": 15,
+    "transcript": [
+      "Repérez les trajets en retard ou à risque.",
+      "Filtrez la liste selon le retard.",
+      "Sur la carte, sélectionnez un trajet et vérifiez le dernier arrêt et le prochain rendez-vous."
+    ]
+  },
+  {
+    "id": "ai-forecasting",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez les prévisions de demande et de capacité et fixez l’horizon.",
+      "Comparez les collectes réservées à l’estimation du jour.",
+      "Vérifiez les données sources avant de prévoir des capacités supplémentaires."
+    ]
+  },
+  {
+    "id": "operations-agents",
+    "seconds": 14,
+    "transcript": [
+      "Créez une proposition d’agent et choisissez l’action et la source.",
+      "Prévisualisez la proposition et comparez-la à la source.",
+      "Soumettez-la à un autre utilisateur pour validation."
+    ]
+  },
+  {
+    "id": "vehicles-availability",
+    "seconds": 14,
+    "transcript": [
+      "Ouvrez le véhicule et consultez son calendrier de disponibilité.",
+      "Modifiez la disponibilité en précisant le statut et les dates.",
+      "Appliquez la modification et vérifiez le calendrier."
+    ]
+  },
+  {
+    "id": "drivers",
+    "seconds": 17,
+    "transcript": [
+      "Ajoutez un conducteur ou une ressource avec son code et son nom.",
+      "Vérifiez la catégorie du permis, son numéro et sa date d’expiration.",
+      "Enregistrez la fiche et vérifiez la disponibilité avant l’affectation."
+    ]
+  },
+  {
+    "id": "compliance-safety",
+    "seconds": 15,
+    "transcript": [
+      "Filtrez par priorité pour repérer les renouvellements à prévoir.",
+      "Ouvrez l’exigence et vérifiez l’échéance et les justificatifs.",
+      "Actualisez les justificatifs et vérifiez l’historique."
+    ]
+  },
+  {
+    "id": "lifecycle-costs",
+    "seconds": 15,
+    "transcript": [
+      "Choisissez le véhicule et la période, puis lancez le rapport.",
+      "Comparez les frais d’exploitation aux coûts d’achat ou de location.",
+      "Vérifiez le kilométrage avant d’interpréter le coût au kilomètre."
+    ]
+  },
+  {
+    "id": "workshop-maintenance",
+    "seconds": 14,
+    "transcript": [
+      "Créez une fiche d’intervention avec le problème et la priorité.",
+      "Démarrez les travaux et imputez les pièces utilisées à la fiche.",
+      "Vérifiez les réparations et les coûts avant de terminer."
+    ]
+  },
+  {
+    "id": "spare-parts",
+    "seconds": 15,
+    "transcript": [
+      "Repérez la pièce dans le stock par emplacement et vérifiez la quantité disponible.",
+      "Réservez la quantité nécessaire pour la fiche d’intervention.",
+      "Ouvrez les réservations et sortez les pièces lors de leur retrait."
+    ]
+  },
+  {
+    "id": "tyres",
+    "seconds": 15,
+    "transcript": [
+      "Choisissez le véhicule et le pneu monté sur le schéma des roues.",
+      "Vérifiez le numéro de série et choisissez le retour au magasin.",
+      "Enregistrez la dépose et vérifiez le retour du pneu en stock."
+    ]
+  },
+  {
+    "id": "fuel",
+    "seconds": 15,
+    "transcript": [
+      "Enregistrez un plein et choisissez le véhicule.",
+      "Saisissez la date, le kilométrage, la quantité de carburant et le prix.",
+      "Enregistrez le plein puis affichez uniquement les écarts à examiner."
+    ]
+  },
+  {
+    "id": "carrier-network",
+    "seconds": 15,
+    "transcript": [
+      "Créez un appel d’offres pour la liaison dans le tableau des offres.",
+      "Invitez les transporteurs admissibles et vérifiez la demande avant publication.",
+      "Enregistrez les réponses et comparez les offres avant attribution."
+    ]
+  },
+  {
+    "id": "document-center",
+    "seconds": 14,
+    "transcript": [
+      "Recherchez le document par référence ou par source.",
+      "Ouvrez les détails et vérifiez la fiche associée.",
+      "Importez une révision pour actualiser le fichier en conservant son historique."
+    ]
+  },
+  {
+    "id": "document-designer",
+    "seconds": 15,
+    "transcript": [
+      "Choisissez le type de document et ouvrez ou créez un modèle.",
+      "Disposez les champs et prévisualisez une transaction.",
+      "Enregistrez le brouillon et contrôlez l’aperçu avant publication."
+    ]
+  },
+  {
+    "id": "partner-access",
+    "seconds": 14,
+    "transcript": [
+      "Vérifiez l’agence et créez un compte partenaire.",
+      "Sélectionnez le type de partenaire et la fiche correspondante.",
+      "Confirmez l’identité associée et l’agence avant la création."
+    ]
+  },
+  {
+    "id": "master-data",
+    "seconds": 16,
+    "transcript": [
+      "Choisissez le domaine de données de référence et le registre.",
+      "Recherchez par code ou nom, y compris les fiches inactives, pour éviter les doublons.",
+      "Créez une fiche, renseignez les champs obligatoires et enregistrez."
+    ]
+  },
+  {
+    "id": "tax-categories",
+    "seconds": 15,
+    "transcript": [
+      "Dans les données de référence, créez une catégorie fiscale.",
+      "Donnez à chaque composante un code, un nom et un taux.",
+      "Enregistrez la catégorie et affectez-la au code de frais concerné."
+    ]
+  },
+  {
+    "id": "rates-contracts",
+    "seconds": 16,
+    "transcript": [
+      "Créez un tarif et choisissez le contrat client.",
+      "Définissez la liaison, la base tarifaire, le montant et les dates de validité.",
+      "Soumettez le tarif à validation et vérifiez le devis après approbation."
+    ]
+  },
+  {
+    "id": "setup",
+    "seconds": 16,
+    "transcript": [
+      "Ouvrez les paramètres d’exploitation et vérifiez l’organisation et l’agence.",
+      "Vérifiez le pays, la devise, le fuseau horaire et l’adresse du vendeur.",
+      "Enregistrez séparément les paramètres de l’organisation et de l’agence."
+    ]
+  },
+  {
+    "id": "number-series",
+    "seconds": 16,
+    "transcript": [
+      "Repérez le type de fiche dont vous souhaitez modifier la numérotation.",
+      "Indiquez le préfixe, la prochaine valeur et le nombre de chiffres.",
+      "Vérifiez le prochain numéro dans l’aperçu avant d’enregistrer."
+    ]
+  },
+  {
+    "id": "feature-flags",
+    "seconds": 14,
+    "transcript": [
+      "Vérifiez l’organisation. Chaque option concerne toutes ses agences.",
+      "Lisez la description et modifiez l’option souhaitée.",
+      "Enregistrez la ligne et vérifiez son état."
+    ]
+  },
+  {
+    "id": "notification-settings",
+    "seconds": 15,
+    "transcript": [
+      "Une fois le relais configuré, sélectionnez et enregistrez les alertes.",
+      "Dans vos préférences, activez les courriels et choisissez la langue.",
+      "Enregistrez et envoyez-vous un courriel de test."
+    ]
+  },
+  {
+    "id": "global-settings",
+    "seconds": 16,
+    "transcript": [
+      "Ouvrez la configuration du relais de messagerie dans les paramètres globaux.",
+      "Indiquez le serveur, le port, la sécurité et l’adresse d’expédition.",
+      "Enregistrez puis vérifiez l’envoi dans les paramètres de notification."
+    ]
+  },
+  {
+    "id": "integration-center",
+    "seconds": 16,
+    "transcript": [
+      "Ouvrez la file des événements sortants et recherchez la référence.",
+      "Vérifiez le type d’événement et la destination puis ouvrez les détails.",
+      "Consultez les tentatives pour voir le résultat et la cause de l’échec."
+    ]
+  },
+  {
+    "id": "connector-setup",
+    "seconds": 16,
+    "transcript": [
+      "Ajoutez un connecteur avec une clé unique et un nom explicite.",
+      "Choisissez le fournisseur et le sens du flux, puis vérifiez les correspondances.",
+      "Enregistrez et testez la configuration localement."
+    ]
+  },
+  {
+    "id": "gps-maps",
+    "seconds": 17,
+    "transcript": [
+      "Ouvrez la configuration GPS et cartes du centre d’intégration.",
+      "Préparez le connecteur GPS et vérifiez les six correspondances.",
+      "Validez un exemple et vérifiez le véhicule, l’heure et les coordonnées."
+    ]
+  },
+  {
+    "id": "erp-retries",
+    "seconds": 15,
+    "transcript": [
+      "Dans les tentatives de livraison, recherchez la facture.",
+      "Vérifiez le motif de l’échec, le nombre de relances et la limite.",
+      "Recherchez l’accusé de réception après reprise. Il ne vaut pas paiement."
+    ]
+  },
+  {
+    "id": "accounting-mappings",
+    "seconds": 17,
+    "transcript": [
+      "Choisissez le fournisseur et la destination, puis créez une correspondance.",
+      "Sélectionnez la cible comptable et saisissez son identifiant externe.",
+      "Enregistrez et validez un document pour repérer les éléments manquants."
+    ]
+  },
+  {
+    "id": "tenants",
+    "seconds": 15,
+    "transcript": [
+      "Créez une organisation en indiquant son code et son nom.",
+      "Choisissez le groupe et le pays, puis indiquez la première agence.",
+      "Vérifiez la limite de connexions simultanées avant la création."
+    ]
+  },
+  {
+    "id": "branches",
+    "seconds": 16,
+    "transcript": [
+      "Dans le répertoire, repérez l’agence et cliquez sur Modifier.",
+      "Vérifiez le nom et le fuseau horaire. Le code reste inchangé.",
+      "Enregistrez et vérifiez les utilisateurs autorisés dans cette agence."
+    ]
+  },
+  {
+    "id": "roles",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez le rôle et examinez les modules et actions sensibles.",
+      "Pour un rôle personnalisé, sélectionnez uniquement les droits nécessaires.",
+      "Enregistrez et vérifiez les utilisateurs affectés."
+    ]
+  },
+  {
+    "id": "tenant-users",
+    "seconds": 15,
+    "transcript": [
+      "Vérifiez l’organisation et recherchez l’identifiant.",
+      "Choisissez Gérer pour contrôler les accès ou modifiez le courriel.",
+      "Enregistrez puis consultez l’historique pour confirmer la modification."
+    ]
+  },
+  {
+    "id": "audit-trail",
+    "seconds": 13,
+    "transcript": [
+      "Vérifiez l’organisation et réduisez la période.",
+      "Filtrez par utilisateur ou événement.",
+      "Ouvrez l’entrée et vérifiez la fiche concernée et l’horodatage."
+    ]
+  },
+  {
+    "id": "system-health",
+    "seconds": 15,
+    "transcript": [
+      "Actualisez l’état du système et vérifiez l’heure du dernier contrôle.",
+      "Consultez le diagnostic des services et repérez les anomalies.",
+      "Lors du signalement, indiquez le service concerné et l’heure."
+    ]
+  },
+  {
+    "id": "ask-dyna",
+    "seconds": 16,
+    "transcript": [
+      "Vérifiez l’agence et ouvrez Dyna dans la barre supérieure.",
+      "Demandez « Comment créer une commande ? » puis envoyez la question.",
+      "Suivez les étapes autorisées. Ouvrez une nouvelle discussion pour changer de sujet."
+    ]
+  },
+  {
+    "id": "team-chat",
+    "seconds": 15,
+    "transcript": [
+      "Ouvrez la messagerie d’équipe en haut de la page.",
+      "Recherchez un collègue et vérifiez son nom.",
+      "Rédigez votre message et envoyez-le. Revenez aux conversations pour lire les réponses."
+    ]
+  },
+  {
+    "id": "notifications",
+    "seconds": 13,
+    "transcript": [
+      "Ouvrez la cloche pour consulter les alertes non lues.",
+      "Vérifiez la gravité et ouvrez la fiche liée à l’alerte.",
+      "Après vérification, marquez les alertes affichées comme lues."
+    ]
+  }
+]

@@ -1,0 +1,233 @@
+.hero.hero--workspace {
+  min-height: 0;
+  gap: 16px;
+  padding: 2px 0 15px;
+  border-radius: 0;
+  color: #14263e;
+  background: none;
+  box-shadow: none;
+}
+
+.hero.hero--workspace::after,
+.hero--workspace .eyebrow {
+  display: none;
+}
+
+.hero--workspace h1 {
+  margin: 0 0 5px;
+  font-size: clamp(23px, 2.5vw, 32px);
+}
+
+.hero--workspace p {
+  color: #536983;
+  line-height: 1.55;
+}
+
+.hero--workspace .refresh {
+  flex: none;
+  border-color: #d6e2ee;
+  box-shadow: 0 1px 2px #1536600d;
+}
+
+.topbar .install-app-action {
+  flex: none;
+  padding: 8px 10px;
+  font-size: .8125rem;
+  white-space: nowrap;
+}
+
+.login-card .install-app-action {
+  margin-inline: auto;
+}
+
+.tr-register-toolbar {
+  padding-block: 5px 7px;
+  align-items: center;
+  gap: 9px;
+}
+
+.tr-register-toolbar .tr-register-search {
+  position: relative;
+  flex: 1 1 190px;
+  min-width: 0;
+}
+
+.tr-register-search > svg {
+  position: absolute;
+  inset-inline-start: 12px;
+  inset-block-start: 50%;
+  inline-size: 18px;
+  block-size: 18px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--rw-muted, #536983);
+}
+
+.tr-register-search .field {
+  min-height: 40px;
+  background: #f6f9fc;
+}
+
+.tr-register-toolbar .tr-register-search > input.field {
+  padding-inline-start: 38px;
+}
+
+.tr-register-toolbar .tr-register-select {
+  width: min(190px, 100%);
+  min-height: 40px;
+}
+
+.tr-register-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid #dbe6f0;
+  border-radius: 9px;
+  background: #edf3f9;
+}
+
+.tr-register-status button {
+  min-height: 32px;
+  padding: 4px 9px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #416080;
+  background: transparent;
+  font-size: .78125rem;
+  font-weight: 600;
+}
+
+.tr-register-status button[aria-pressed='true'] {
+  border-color: #d5e1ed;
+  color: #174d92;
+  background: #fff;
+  box-shadow: 0 1px 2px #15366013;
+}
+
+.tr-register-toolbar > button {
+  margin-inline-start: auto;
+}
+
+.settings-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mobile-navigation-toggle,
+.mobile-navigation-backdrop {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  body {
+    min-width: 320px;
+  }
+
+  .app .main,
+  .app[dir='rtl'] .main {
+    width: 100%;
+    margin: 0;
+  }
+
+  .app .sidebar {
+    display: none;
+  }
+
+  .mobile-navigation-open .sidebar {
+    display: flex;
+    width: min(280px, 85vw);
+    padding: 18px 12px 14px;
+    z-index: 5;
+  }
+
+  .mobile-navigation-open :is(.sidebar .nav-label, .sidebar .brand > div:last-child) {
+    display: block;
+  }
+
+  .mobile-navigation-open :is(.sidebar .menu-search, .sidebar .nav-item) {
+    display: flex;
+    justify-content: flex-start;
+    font-size: .875rem;
+  }
+
+  .mobile-navigation-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 4;
+    border: 0;
+    background: rgb(15 29 54 / 42%);
+  }
+
+  .mobile-navigation-toggle {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 36px;
+    height: 38px;
+    border: 1px solid #d8e3ee;
+    border-radius: 8px;
+    background: #fff;
+    color: #214665;
+  }
+
+  .topbar {
+    min-height: 62px;
+    height: auto;
+    padding: 9px 10px;
+    flex-wrap: wrap;
+  }
+
+  .topbar .scope,
+  .topbar .scope.branch {
+    display: flex;
+    flex: 1 1 108px;
+    min-width: 0;
+    height: 42px;
+  }
+
+  .topbar .scope select {
+    width: 100%;
+    text-overflow: ellipsis;
+  }
+
+  .topbar .global-search,
+  .topbar .priority-shortcut,
+  .topbar .user .avatar {
+    display: none;
+  }
+
+  .topbar .user {
+    margin-inline-start: 0;
+  }
+
+  .topbar .signout {
+    padding: 7px 9px;
+    font-size: .75rem;
+  }
+
+  .crumb {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 620px) {
+  .settings-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero.hero--workspace {
+    align-items: flex-start;
+  }
+
+  .hero--workspace .refresh {
+    padding: 7px 9px;
+    font-size: .75rem;
+  }
+
+  .topbar .install-app-action {
+    padding: 7px;
+    font-size: .75rem;
+  }
+}

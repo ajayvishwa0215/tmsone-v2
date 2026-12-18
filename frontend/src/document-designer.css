@@ -1,0 +1,335 @@
+.dd-workspace {
+  grid-template-columns: minmax(215px, 265px) minmax(0, 1fr);
+  align-items: start;
+}
+
+.dd-workspace[data-register-visible='false'] {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.dd-register > .tr-field {
+  margin-block-start: 14px;
+}
+
+.dd-defaults-toggle {
+  margin-block-start: 14px;
+}
+
+.dd-defaults-toggle[aria-expanded='true'] {
+  border-color: var(--rw-accent);
+  background: var(--rw-selected);
+}
+
+.dd-print-defaults {
+  display: grid;
+  gap: 14px;
+}
+
+.dd-template-default {
+  color: var(--rw-accent);
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.dd-template-list {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+}
+
+.dd-template-group {
+  margin-block-start: 18px;
+}
+
+.dd-template-group h3 {
+  margin: 0;
+  font-size: 13px;
+  color: var(--rw-muted);
+}
+
+.dd-template-group .dd-template-list {
+  margin-block-start: 8px;
+}
+
+.dd-template-list button {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+  background: var(--rw-surface);
+  color: var(--rw-ink);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.dd-template-list button:hover:not(:disabled),
+.dd-template-list button[aria-pressed='true'] {
+  background: var(--rw-selected);
+  border-color: var(--rw-accent);
+}
+
+.dd-template-list small, .dd-help {
+  color: var(--rw-muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.dd-template-status {
+  border-radius: 999px;
+  background: var(--rw-subtle);
+  color: var(--rw-muted);
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.dd-template-status[data-published='true'] {
+  background: var(--rw-selected);
+  color: var(--rw-accent);
+}
+
+.dd-editor,
+.dd-editing {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+}
+
+.dd-editing {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.dd-editor > .tr-panel,
+.dd-editing > .tr-panel,
+.dd-design > .tr-panel,
+.dd-design-editor > .tr-panel {
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.dd-editor .tr-heading {
+  padding-block-end: 12px;
+}
+
+.app .dd-editor .tr-heading h2 {
+  font: 700 14px/1.4 Manrope, sans-serif;
+}
+
+.app[dir='rtl'] .dd-editor .tr-heading h2 {
+  font-family: inherit;
+}
+
+.dd-editor .tr-heading + .dd-fields {
+  margin-block-start: 12px;
+}
+
+.dd-toolbar, .dd-action-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dd-toolbar {
+  margin-block-start: 12px;
+}
+
+.dd-tabs {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  width: max-content;
+  max-width: 100%;
+  padding: 4px;
+  background: var(--rw-subtle);
+  border: 1px solid var(--rw-border);
+  border-radius: 9px;
+}
+
+.dd-tabs button {
+  min-height: 32px;
+  padding: 6px 11px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--rw-muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.dd-tabs button[aria-pressed='true'] {
+  background: var(--rw-surface);
+  color: var(--rw-accent);
+  border-color: var(--rw-border);
+}
+
+.dd-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.dd-fields > .tr-wide {
+  grid-column: 1 / -1;
+}
+
+.dd-margins {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.dd-customer,
+.dd-preview-actions,
+.dd-branding {
+  margin-block-start: 14px;
+}
+
+.dd-subheading {
+  color: var(--rw-ink);
+  margin-block: 16px 9px !important;
+}
+
+.dd-branding {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.dd-branding img {
+  width: 113px;
+  height: 72px;
+  padding: 6px;
+  border: 1px solid var(--rw-border);
+  border-radius: 8px;
+  background: white;
+  object-fit: contain;
+}
+
+.dd-branding > div {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+.dd-block-detail {
+  padding: 12px 0 0;
+  margin: 0;
+}
+
+.dd-block-image {
+  margin-block-end: 16px;
+}
+
+.dd-actions {
+  position: sticky;
+  bottom: 12px;
+  z-index: 1;
+  padding: 13px 16px;
+}
+
+.dd-action-row :is(.primary, .secondary),
+.dd-preview-actions :is(.primary, .secondary) {
+  padding: 8px 11px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.dd-actions > p {
+  margin: 0 0 9px;
+}
+
+.dd-workspace button:disabled:not([aria-pressed='true']) {
+  opacity: .55;
+  cursor: default;
+}
+
+.dd-workspace button:focus-visible,
+.dd-workspace a:focus-visible {
+  outline: 2px solid var(--rw-accent);
+  outline-offset: 1px;
+}
+
+@media (max-width: 1020px) {
+  .dd-workspace { grid-template-columns: 1fr; }
+  .dd-template-list { grid-template-columns: repeat(auto-fill, minmax(min(185px, 100%), 1fr)); }
+}
+
+@media (max-width: 570px) {
+  .dd-fields { grid-template-columns: 1fr; }
+  .dd-margins { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dd-actions { position: static; }
+}
+.dd-copy-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-block-start: 12px;
+  padding-block-start: 12px;
+  border-block-start: 1px solid var(--line, #dbe5ef);
+}
+
+.dd-copy-form > .tr-field {
+  flex: 1 1 230px;
+}
+
+.dd-view-controls button[aria-pressed='true'] {
+  border-color: var(--rw-accent);
+  background: var(--rw-selected);
+}
+
+.dd-design, .dd-design-editor {
+  display: grid;
+  min-width: 0;
+  gap: 12px;
+  align-content: start;
+}
+
+@media (min-width: 1560px) {
+  .dd-workspace[data-register-visible='false'] .dd-design[data-live='true'] {
+    grid-template-columns: minmax(260px, .42fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .dd-workspace[data-register-visible='false'] .dd-live {
+    position: sticky;
+    top: 84px;
+  }
+}
+
+.dd-live-fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
+}
+
+.dd-live-tools {
+  justify-content: start;
+  margin-block: 12px;
+  color: var(--rw-muted);
+  font-size: 13px;
+}
+
+.dd-live-page {
+  overflow: auto;
+  max-height: min(64vh, 580px);
+  padding: 14px;
+  background: var(--rw-subtle);
+  border: 1px solid var(--rw-border);
+  border-radius: 10px;
+}
+
+.dd-live-page img {
+  display: block;
+  height: auto;
+  max-width: none;
+  margin-inline: auto;
+  border: 1px solid var(--rw-border);
+}
+
+

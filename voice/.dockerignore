@@ -1,0 +1,7 @@
+**
+!transcribe.py
+.env*
+**/.env*
+**/*.pem
+**/*.key
+

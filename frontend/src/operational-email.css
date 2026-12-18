@@ -1,0 +1,25 @@
+.operational-email { display: grid; gap: .8rem; }
+.operational-email p { margin: 0; }
+.operational-email__muted { color: var(--rw-muted); }
+.operational-email__relay {
+  padding: .65rem .8rem;
+  border-inline-start: 3px solid var(--rw-border);
+  border-radius: .4rem;
+  background: var(--rw-subtle);
+  color: var(--rw-ink);
+}
+.operational-email__relay[data-relay-configured='true'] { border-inline-start-color: var(--rw-accent); }
+.operational-email__events { display: grid; gap: .55rem; padding: .75rem; border: 1px solid var(--rw-border); border-radius: .55rem; }
+.operational-email__events legend { padding-inline: .3rem; font-weight: 650; }
+.operational-email__check { display: flex; align-items: center; gap: .55rem; min-block-size: 1.7rem; }
+.operational-email__check input { flex: none; accent-color: var(--rw-accent); }
+.operational-email__language { display: grid; gap: .35rem; inline-size: min(100%, 16rem); }
+.account-email-settings-section + .account-email-settings-section {
+  margin-block-start: 1.25rem;
+  border-block-start: 1px solid var(--rw-border);
+  padding-block-start: 1.25rem;
+}
+.account-email-settings-section > h3 {
+  margin: 0 0 .65rem;
+  font-size: 1rem;
+}

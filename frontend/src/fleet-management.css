@@ -1,0 +1,29 @@
+.fleet-management { display: grid; gap: 14px; align-content: start; }
+.fleet-anchor { display: grid; gap: 14px; scroll-margin-block-start: 100px; }
+.fleet-form-fields { display: contents; }
+.fleet-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--rw-form-actions-gap, 8px); margin-block-start: var(--rw-form-section-gap, 16px); }
+.fleet-resource-row-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--rw-form-actions-gap, 8px); }
+.fleet-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--rw-form-gap, 12px); }
+.fleet-timeline { list-style: none; margin: 0; padding: 0; display: grid; }
+.fleet-timeline > li { padding: 10px 0; border-bottom: 1px solid #e3eaf5; display: grid; gap: 4px; }
+.fleet-timeline > li:last-child { border-bottom: 0; }
+.fleet-timeline p, .fleet-timeline small { color: #576783; margin: 0; overflow-wrap: anywhere; }
+.fleet-timeline .small-button { justify-self: start; text-decoration: none; }
+.fleet-metric-button { color: inherit; text-align: start; cursor: pointer; }
+.fleet-metric-button[aria-pressed=true] { outline: 2px solid #2361bb; outline-offset: 1px; }
+.fleet-fieldset { border: 0; padding: 0; margin: 0; }
+.fleet-fieldset > label:has(input[type=checkbox]) { padding: 8px; border-radius: 8px; background: #f1f5fc; }
+.fleet-tyre-count { display: grid; align-content: start; gap: 4px; }
+.fleet-tyre-count small { color: var(--rw-muted, #576783); }
+.fleet-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 14px 0; padding-inline-start: 22px; }
+.fleet-flow li { border: 1px solid #e2eaf5; padding: 8px; border-radius: 8px; font-weight: 650; }
+.fleet-underlay { display: block; color: #8a4823; margin-block-start: 3px; }
+.fleet-priority[data-critical=true], .fleet-badge[data-status=OUT_OF_SERVICE], .fleet-badge[data-status=INSPECTION_HOLD] { color: #a5213a; background: #feeff1; }
+.fleet-priority { border-radius: 12px; padding: 4px 8px; white-space: nowrap; }
+.fleet-badge[data-status=ON_TRIP] { color: #214c9c; background: #e6efff; }
+.fleet-badge[data-status=WORKSHOP] { color: #814618; background: #fff0d9; }
+.fleet-badge[data-status=OFF_DUTY] { color: #465575; background: #edf1f8; }
+@media (max-width: 850px) {
+  .fleet-detail-grid { grid-template-columns: 1fr; }
+  .fleet-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

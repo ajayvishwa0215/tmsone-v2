@@ -1,0 +1,62 @@
+.grid-advanced-filters, .grid-rule-chips, .grid-rule-builder {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .45rem;
+  min-inline-size: 0;
+}
+
+.grid-advanced-filters:has(.grid-rule-builder) {
+  flex-basis: 100%;
+}
+
+.grid-rule-builder {
+  flex: 1 1 100%;
+  align-items: end;
+  padding: .7rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.grid-rule-builder > label {
+  display: grid;
+  gap: .25rem;
+  min-inline-size: 0;
+}
+
+.grid-rule-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  max-block-size: 7rem;
+  overflow: auto;
+  border: 0;
+  padding: .25rem;
+  margin: 0;
+}
+
+.grid-rule-options label { display: inline-flex; align-items: center; gap: .25rem; }
+.grid-rule-options input[type='checkbox'] { inline-size: 1rem; min-block-size: auto; }
+
+.grid-rule-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: inherit;
+  background: color-mix(in srgb, currentColor 9%, transparent);
+  cursor: pointer;
+  max-inline-size: 16rem;
+  padding: .3rem .4rem;
+}
+
+.grid-rule-chip bdi { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.grid-rule-chip:hover {
+  background: color-mix(in srgb, currentColor 16%, transparent);
+}
+.grid-excel { display: inline-flex; align-items: center; flex-wrap: wrap; gap: .35rem; }
+
+@media print {
+  .grid-advanced-filters, .grid-excel { display: none; }
+}

@@ -1,0 +1,108 @@
+.tyre-movement-tools {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-inline-size: 0;
+}
+
+.tyre-movement-stock {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  padding: 12px;
+  background: var(--rw-subtle, #f5f8fb);
+  border: 1px solid var(--rw-border, #dce5ef);
+  border-radius: 12px;
+}
+
+.tyre-movement-stock h3,
+.tyre-movement-stock p,
+.tyre-movement-stock-list {
+  margin: 0;
+}
+
+.tyre-movement-stock h3 { font-size: 1rem; }
+
+.tyre-movement-stock p {
+  color: var(--rw-muted, #526884);
+  font-size: .85rem;
+}
+
+.tyre-movement-stock input {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: 38px;
+  padding: 6px 9px;
+  border: 1px solid var(--rw-border, #dce5ef);
+  border-radius: 7px;
+  background: var(--rw-surface, #fff);
+  color: inherit;
+  font: inherit;
+}
+
+.tyre-movement-stock-list {
+  display: grid;
+  gap: 6px;
+  max-block-size: 18rem;
+  overflow: auto;
+  padding: 3px;
+  list-style: none;
+}
+
+.tyre-movement-stock-item,
+.tyre-movement-bin {
+  display: grid;
+  inline-size: 100%;
+  gap: 2px;
+  padding: 8px 10px;
+  border: 1px solid var(--rw-border, #dce5ef);
+  border-radius: 8px;
+  background: var(--rw-surface, #fff);
+  color: var(--rw-ink, #17243a);
+  font: inherit;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.tyre-movement-stock-item small,
+.tyre-movement-bin small {
+  color: var(--rw-muted, #526884);
+  font-size: .8rem;
+}
+
+button.tyre-movement-stock-item { cursor: grab; }
+button.tyre-movement-stock-item:active { cursor: grabbing; }
+
+.tyre-movement-stock-item[aria-pressed='true'] {
+  border-color: var(--rw-accent, #174ba5);
+  background: var(--rw-selected, #e8f2ff);
+}
+
+.tyre-movement-destinations {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.tyre-movement-bin {
+  border-style: dashed;
+  background: var(--rw-subtle, #f5f8fb);
+}
+
+.tyre-movement-bin[data-destination='stock'] { grid-column: 1 / -1; }
+.tyre-movement-bin[data-destination='stock'][aria-disabled='false'] {
+  border-color: var(--rw-accent, #174ba5);
+  background: var(--rw-tint, #edf4fb);
+}
+
+.tyre-movement-bin[aria-disabled='true'] { cursor: default; }
+
+.tyre-movement-bin[data-tyre-drop='ready'] {
+  border-color: var(--rw-accent, #174ba5);
+  background: var(--rw-selected, #e8f2ff);
+}
+
+.tyre-movement-tools :is(input, button):focus-visible {
+  outline: 2px solid var(--rw-accent, #174ba5);
+  outline-offset: 1px;
+}

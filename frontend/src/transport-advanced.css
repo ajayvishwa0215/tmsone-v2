@@ -1,0 +1,28 @@
+.planning-select-list {
+  display: grid;
+  gap: .5rem;
+  max-block-size: 15rem;
+  overflow: auto;
+  margin-block: 1rem;
+  padding: .75rem;
+  border: 1px solid var(--line, var(--border, #c9d8e5));
+  border-radius: .65rem;
+}
+.planning-select-list h3 { margin: 0; }
+.planning-select-list label { display: block; overflow-wrap: anywhere; }
+.planning-select-list input[type="checkbox"] { margin-inline-end: .55rem; }
+.planning-result { display: grid; grid-template-columns: minmax(0, 1fr); gap: .8rem; margin-block-start: 1.3rem; min-inline-size: 0; }
+.planning-result > * { min-inline-size: 0; }
+.planning-result :is(p, li, summary) { overflow-wrap: anywhere; }
+.planning-packing-canvas { display: block; inline-size: 100%; max-inline-size: 640px; block-size: auto; background: #edf4fc; border-radius: .6rem; }
+.planning-rotation { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin-block-start: .65rem; }
+.planning-rotation input { max-inline-size: 100%; }
+.planning-result ol { padding-inline-start: 1.35rem; }
+.planning-forecast-chart { display: flex; gap: .55rem; overflow-x: auto; margin-block: 1rem; padding-block: .25rem; }
+.planning-forecast-day { display: grid; place-items: center; gap: .35rem; flex: 1 0 3.4rem; border: 1px solid transparent; padding: .45rem .2rem; color: inherit; background: transparent; border-radius: .55rem; }
+.planning-forecast-day:is(:hover,[aria-pressed="true"]) { border-color: #6095cb; }
+.planning-forecast-day time { font-size: .72rem; text-align: center; }
+.planning-forecast-track { position: relative; display: block; inline-size: 68%; block-size: 5rem; border-radius: .35rem; background: rgb(60 115 178 / .14); overflow: hidden; }
+.planning-forecast-track > span, .planning-forecast-track i { position: absolute; inset-inline: 0; inset-block-end: 0; display: block; }
+.planning-forecast-track > span { background: #69b3ee; }
+.planning-forecast-track i { background: #235bbd; }

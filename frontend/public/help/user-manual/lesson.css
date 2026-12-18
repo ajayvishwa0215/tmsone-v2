@@ -1,0 +1,52 @@
+.lesson {
+  margin-block: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid #c0dcf6;
+  box-shadow: 0 5px 16px #15599c0a;
+  background: linear-gradient(115deg, #edf6ff, #f9fcff 68%, #ebf7ff);
+}
+.lesson .lesson-toggle {
+  width: 100%;
+  display: grid;
+  grid-template-columns: auto minmax(0,1fr) auto;
+  align-items: center;
+  gap: .9rem;
+  color: #184977;
+  padding: 1rem 1.15rem;
+  text-align: start;
+  border: none;
+  border-radius: 1rem;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+.lesson .lesson-toggle:hover { background: #cce9ff50; }
+.lesson .lesson-icon {
+  display: grid;
+  place-items: center;
+  width: 2.85rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #1385df, #0c4da3);
+  box-shadow: 0 4px 10px #1763ac2b, inset 0 1px 1px #fff6;
+}
+.lesson-icon::before {
+  content: "";
+  width: .98rem;
+  height: 1.14rem;
+  background: white;
+  clip-path: polygon(12% 0, 100% 50%, 12% 100%);
+}
+.lesson-toggle[aria-expanded=true] .lesson-icon::before {
+  clip-path: polygon(0 12%,13% 0,50% 38%,87% 0,100% 12%,62% 50%,100% 88%,87% 100%,50% 62%,13% 100%,0 88%,38% 50%);
+}
+.lesson-toggle small { display: block; color: #44617e; font-size: .86rem; }
+.lesson-toggle bdi { font-size: .87rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.lesson video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #092846; }
+.lesson details { border-top: 1px solid #d7e8f8; font-size: .9rem; padding-inline: 1.15rem; }
+.lesson summary { cursor: pointer; font-weight: 600; color: #145995; padding-block: .45rem; }
+.lesson [role=status] { color: #953a1e; padding-inline: 1rem; }
+@media (max-width: 480px) {
+  .lesson .lesson-toggle { padding: .75rem; gap: .6rem; }
+  .lesson .lesson-icon { width: 2.2rem; }
+}

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f7fc">
+  <link rel="stylesheet" href="/help/user-manual/lesson.css">
+  <title>دليل مستخدم tmsOne.ai</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f2f7fc;
+      --surface: #fff;
+      --heading: #132d4d;
+      --text: #374f67;
+      --accent: #1361ad;
+      --line: #ccdfef;
+      --highlight: #e1f1fd;
+      --max-width: 1440px;
+      --header-height: 72px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--page);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: var(--accent); text-underline-offset: .16em; }
+    a:hover { color: #0b4581; }
+    a, button, input { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    [hidden] { display: none !important; }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    button:disabled { cursor: default; }
+    .skip-link { position: fixed; z-index: 5; inset-block-start: .6rem; inset-inline-start: .6rem; padding: .4rem 1rem; background: var(--surface); transform: translateY(-170%); }
+    .skip-link:focus { transform: none; }
+    .masthead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 3;
+      border-block-end: 1px solid var(--line);
+      background: linear-gradient(105deg, #fbfdff 15%, #eef6fe 60%, #d8e9fa);
+    }
+    .masthead-inner {
+      max-inline-size: var(--max-width);
+      margin: auto;
+      min-block-size: var(--header-height);
+      padding: .7rem clamp(1.2rem, 3.3vw, 3rem);
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+    }
+    .brand {
+      color: var(--heading);
+      font-size: 1.33rem;
+      font-weight: 700;
+      letter-spacing: -.035em;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      white-space: nowrap;
+    }
+    .brand img { block-size: 36px; inline-size: 36px; border-radius: 9px; }
+    .brand span span { color: var(--accent); }
+    .masthead h1 {
+      border-inline-start: 1px solid #bad1e7;
+      margin: 0;
+      margin-inline-start: .4rem;
+      padding-inline-start: 1.15rem;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #314d69;
+    }
+    .menu-toggle {
+      display: none;
+      margin-inline-start: auto;
+      padding: .45rem .8rem;
+      border: 1px solid var(--line);
+      border-radius: 7px;
+      background: var(--surface);
+      color: var(--heading);
+      font-weight: 600;
+    }
+    .layout {
+      max-inline-size: var(--max-width);
+      min-block-size: calc(100vh - var(--header-height));
+      margin: auto;
+      padding: 0 clamp(1.2rem, 3.3vw, 3rem);
+      display: grid;
+      grid-template-columns: minmax(15rem, 17.5rem) minmax(0, 1fr);
+      gap: clamp(1.35rem, 3.5vw, 3.8rem);
+      align-items: start;
+    }
+    .contents {
+      position: sticky;
+      inset-block-start: var(--header-height);
+      max-block-size: calc(100dvh - var(--header-height));
+      overflow: auto;
+      scrollbar-gutter: stable;
+      scrollbar-width: thin;
+      scrollbar-color: #9db7cf transparent;
+      padding-block: 1.55rem 2rem;
+      padding-inline-end: 1.05rem;
+      border-inline-end: 1px solid var(--line);
+      scroll-padding-block: 6.5rem .75rem;
+    }
+    .search { position: sticky; inset-block-start: -1.55rem; padding: 1.05rem 0 .85rem; margin-block-start: -1.05rem; background: var(--page); z-index: 1; }
+    .search-heading { display: flex; align-items: center; justify-content: space-between; gap: .4rem; flex-wrap: wrap; margin-block-end: .38rem; }
+    .search label { font-size: .84rem; font-weight: 700; color: var(--heading); }
+    #toggle-chapters { border: 0; background: transparent; color: var(--accent); padding: .2rem 0; font-size: .8rem; font-weight: 600; }
+    #toggle-chapters:hover { text-decoration: underline; }
+    .search input { box-sizing: border-box; inline-size: 100%; min-inline-size: 0; background: #fff; border: 1px solid #b9cee4; border-radius: 8px; padding: .55rem .72rem; }
+    .chapter-list h2 { margin: .25rem 0; color: #104d85; font: 650 13px/1.45 Inter, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+    .chapter-list h2 button {
+      display: flex; align-items: center; justify-content: space-between; gap: .6rem;
+      inline-size: 100%; min-block-size: 2.55rem; padding: .52rem .72rem .52rem .62rem;
+      background: transparent; border: 0; border-radius: 8px; color: inherit;
+      text-align: start;
+    }
+    .chapter-list h2 button:hover, .chapter-list h2 button[aria-expanded="true"] { background: #e6f1fc; }
+    .chapter-list h2 button::after {
+      content: ""; flex: none; width: .45rem; height: .45rem;
+      border-right: 2px solid; border-bottom: 2px solid; transform: rotate(-45deg);
+    }
+    [dir="rtl"] .chapter-list h2 button::after { transform: rotate(135deg); }
+    .chapter-list h2 button[aria-expanded="true"]::after { transform: rotate(45deg); }
+    .chapter-list ul { margin: 0; padding: 0; list-style: none; }
+    .chapter-list a {
+      display: block; padding: .42rem .66rem; border-inline-start: 3px solid transparent;
+      border-radius: 6px; color: #28445f; font-size: .89rem; font-weight: 500;
+      line-height: 1.28; text-decoration: none; overflow-wrap: anywhere;
+    }
+    .chapter-list a:hover { background: #e9f2fb; }
+    .chapter-list a[aria-current] { border-inline-start-color: var(--accent); background: var(--highlight); color: #0c4a85; font-weight: 700; }
+    #no-chapters { padding-inline: .7rem; font-size: .86rem; }
+    main { min-inline-size: 0; padding-block: 2rem 3rem; scroll-margin-block-start: var(--header-height); }
+    .chapter {
+      padding: clamp(1.15rem, 3vw, 2.6rem);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 6px 24px #15375709;
+      scroll-margin-block-start: calc(var(--header-height) + 1.25rem);
+    }
+    .chapter + .chapter { margin-block-start: 1.35rem; }
+    .chapter h2, .chapter h3, .chapter h4 { color: var(--heading); line-height: 1.22; }
+    .chapter h2 {
+      font-size: clamp(1.65rem, 3vw, 2.48rem);
+      letter-spacing: -.035em;
+      font-weight: 720;
+      margin: 0;
+      padding-block-end: .9rem;
+      border-block-end: 1px solid var(--line);
+    }
+    .chapter h3 { font-size: 1.24rem; margin: 1.95rem 0 .6rem; letter-spacing: -.01em; }
+    .chapter h2[tabindex="-1"]:focus { outline: none; }
+    .chapter h4 { font-size: 1.02rem; margin: 1.4rem 0 .45rem; }
+    .chapter p { margin: .7rem 0; }
+    .chapter p, .chapter li { max-inline-size: 80ch; }
+    .chapter li + li { margin-block-start: .5rem; }
+    .chapter ul, .chapter ol { padding-inline-start: 1.45rem; margin-block: .65rem 1rem; }
+    .chapter ol > li::marker { color: #155b9c; font-weight: 700; }
+    .chapter strong, .chapter b { color: #183855; }
+    .chapter .lede { color: #2c4e6e; font-size: 1.12rem; margin-block: 1rem; }
+    .chapter aside, .chapter .note {
+      padding: .8rem 1rem;
+      background: #eaf4fd;
+      border-radius: 8px;
+      border-inline-start: 3px solid #6398ca;
+    }
+    .chapter dl { margin: 1rem 0; }
+    .chapter dt { color: var(--heading); font-weight: 650; }
+    .chapter dd { margin: .1rem 0 .75rem; }
+    kbd { padding: .06em .31em; background: #edf5fc; border: 1px solid var(--line); border-radius: 4px; font-size: .9em; }
+    .table-wrap, .manual-table { overflow: auto; margin-block: 1rem; }
+    table { inline-size: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: .65rem .7rem; text-align: start; vertical-align: top; border-block-end: 1px solid var(--line); }
+    th { color: var(--heading); background: #edf5fc; }
+    figure { margin: 1.2rem 0; }
+    figure button {
+      display: block;
+      inline-size: 100%;
+      background: #eef5fc;
+      border: 1px solid var(--line);
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      cursor: zoom-in;
+    }
+    figure button:hover { border-color: #7ea8d0; }
+    figure img { display: block; inline-size: 100%; block-size: auto; }
+    figcaption { font-size: .83rem; color: #486279; margin-block-start: .4rem; }
+    .chapter-pagination { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .65rem; margin-block-start: 1rem; }
+    .chapter-pagination a { background: #fafdff; border: 1px solid var(--line); border-radius: 8px; padding: .55rem .75rem; font-weight: 600; font-size: .88rem; text-decoration: none; }
+    .chapter-pagination a:hover { background: var(--highlight); }
+    .image-viewer {
+      max-inline-size: min(97vw, 1650px);
+      max-block-size: 96dvh;
+      padding: 0;
+      color: var(--heading);
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--surface);
+      overflow: auto;
+    }
+    .image-viewer::backdrop { background: #102744b0; }
+    .image-viewer form { display: flex; justify-content: flex-end; padding: .6rem; }
+    .image-viewer button { border: 1px solid var(--line); border-radius: 6px; color: var(--heading); background: #edf5fc; padding: .25rem .65rem; }
+    .image-viewer img { display: block; max-inline-size: 100%; block-size: auto; }
+    .image-viewer p { padding: .55rem .8rem; margin: 0; font-size: .9rem; }
+    @media (max-width: 760px) {
+      :root { --header-height: 62px; }
+      .masthead-inner { gap: .5rem; }
+      .masthead h1 { margin-inline-start: 0; padding-inline-start: .65rem; font-size: .9rem; }
+      .brand { font-size: 1.15rem; }
+      .brand img { block-size: 28px; inline-size: 28px; }
+      .menu-toggle { display: block; font-size: .83rem; }
+      .layout { display: block; padding-inline: .85rem; }
+      .contents { position: static; border: 0; padding: .85rem .35rem; max-block-size: min(56dvh, 29rem); }
+      .search { inset-block-start: -.85rem; }
+      .js .contents:not([data-open]) { display: none; }
+      main { padding-block-start: .95rem; }
+      .chapter { border-radius: 12px; }
+      .chapter table { min-inline-size: 30rem; }
+    }
+    .watermark { position: fixed; inset-inline-end: 1rem; bottom: .5rem; z-index: 12; pointer-events: none; opacity: .62; background: white; color: #284567; padding: .3rem .6rem; border-radius: .6rem; max-width: 80vw; overflow-wrap: anywhere; font-size: .78rem; }
+    .chapter img, .image-viewer img { -webkit-user-drag: none; user-select: none; }
+    @media print { html, body, dialog, dialog::backdrop { display: none !important; visibility: hidden !important; } }
+  </style>
+</head>
+<body hidden>
+  <a class="skip-link" href="#manual-content">انتقل إلى الدليل</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#start"><img alt="" src="/icons/tmsone-192.png"><span dir="ltr">tmsOne<span>.ai</span></span></a>
+      <h1>دليل المستخدم</h1>
+      <button type="button" class="menu-toggle" aria-controls="contents" aria-expanded="false">المحتويات</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="contents" id="contents" aria-label="محتويات الدليل">
+      <div class="search" hidden>
+        <div class="search-heading">
+          <label for="chapter-search">ابحث عن موضوع</label>
+          <button type="button" id="toggle-chapters" aria-controls="chapter-list" data-expand="توسيع الكل" data-collapse="طي الكل">توسيع الكل</button>
+        </div>
+        <input type="search" id="chapter-search" placeholder="ابحث في هذا الدليل" autocomplete="off" aria-controls="chapter-list">
+      </div>
+      <nav class="chapter-list" id="chapter-list" aria-label="الفصول">
+        <!-- MANUAL_NAV -->
+      </nav>
+      <p id="no-chapters" role="status" hidden>لا توجد موضوعات تطابق بحثك.</p>
+    </aside>
+    <main id="manual-content" tabindex="-1">
+      <!-- MANUAL_CHAPTERS -->
+      <nav class="chapter-pagination" id="chapter-pagination" aria-label="الفصل السابق والفصل التالي" data-previous="السابق" data-next="التالي" hidden></nav>
+    </main>
+  </div>
+  <dialog class="image-viewer" aria-label="لقطة شاشة مكبّرة">
+    <form method="dialog"><button type="submit" autofocus>إغلاق لقطة الشاشة</button></form>
+    <img alt="">
+    <p></p>
+  </dialog>
+  <script src="/help/user-manual/manual.js" defer></script>
+</body>
+</html>
+

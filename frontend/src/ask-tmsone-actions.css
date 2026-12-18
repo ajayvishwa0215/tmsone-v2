@@ -1,0 +1,19 @@
+.ask-action__queue-bar, .ask-action__vehicle { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.ask-action__layout, .ask-action__form, .ask-action__approval { display: grid; gap: 12px; }
+.ask-action__approval > button { justify-self: start; }
+.ask-action__form fieldset { min-width: 0; margin: 0; padding: 12px; border: 1px solid var(--rw-border); border-radius: 10px; }
+.ask-action__form .ask-action__fields { display: grid; gap: 12px; padding: 0; border: 0; }
+.ask-action__form legend { padding-inline: 6px; font-weight: 650; }
+.ask-action__pick-list { max-height: 18rem; overflow: auto; display: grid; }
+.ask-action__pick-list label { display: flex; align-items: baseline; gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--rw-border); }
+.ask-action__preview, .ask-action__route, .ask-action__message, .ask-action__blockers { padding: 12px; border-radius: 10px; border: 1px solid var(--rw-border); background: var(--rw-subtle); }
+.ask-action__layout h3, .ask-action__approval h3, .ask-action__route h4 { margin: 0; }
+.ask-action__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 10px; }
+.ask-action__facts dt, .ask-action__register small { color: var(--rw-muted); }
+.ask-action__facts dd { margin: 0; overflow-wrap: anywhere; font-weight: 600; }
+.ask-action__message { margin: 10px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ask-action__register { display: grid; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.ask-action__register li { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; padding: 10px; border: 1px solid var(--rw-border); border-radius: 10px; }
+.ask-action__register li > div { flex: 1 1 15rem; }
+.ask-action__register small { display: block; }
+.ask-action__preview > .ask-tmsone__actions, .ask-action__vehicle { margin-top: 12px; }

@@ -1,0 +1,13 @@
+.tenant-groups__toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-block-end: var(--rw-form-gap, 12px);
+}
+
+.tenant-groups__load-error .tr-error {
+  margin-block: 0 var(--rw-form-gap, 12px);
+}
+
+.tenant-groups .grid-table tbody :is(th, td) bdi {
+  overflow-wrap: anywhere;
+}

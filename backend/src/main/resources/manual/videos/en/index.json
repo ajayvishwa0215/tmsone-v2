@@ -1,0 +1,554 @@
+[
+  {
+    "id": "start",
+    "seconds": 15,
+    "transcript": [
+      "Choose your language on the sign-in page.",
+      "Enter your username and password, then select Sign in.",
+      "Check the organisation and branch before you start work."
+    ]
+  },
+  {
+    "id": "workspace-basics",
+    "seconds": 16,
+    "transcript": [
+      "Click Search in the header to find a document.",
+      "Type part of the order number and look under Documents.",
+      "Use the arrow keys to select a result. Press Enter to open it."
+    ]
+  },
+  {
+    "id": "orders",
+    "seconds": 94,
+    "transcript": [
+      "Hello, I’m Dyna. Let’s create a transport order for eight pallets of shelving.",
+      "On the dashboard, choose Book order. Then select New order.",
+      "Search for the customer. For this delivery, choose Anfa Home and Trade.",
+      "Enter the customer’s purchase order reference. We’ll keep the standard service and priority.",
+      "Under Pickup and delivery, open Saved lane. Choose the retail route.",
+      "Check both locations. The saved lane fills them in for you.",
+      "Enter the pickup appointment and delivery deadline. We’ll use nine in the morning and one thirty in the afternoon.",
+      "Under Cargo and pricing, select the saved shelving item. Choose Euro pallet as the handling unit.",
+      "Enter eight pallets. The saved weight per pallet gives us three point six eight tonnes.",
+      "Choose a box truck, then enter the agreed rate of one thousand eight hundred and fifty dirhams.",
+      "Add the unloading instructions. Use bay three and keep the pallets dry.",
+      "Choose Save as draft. That lets you review the order before you book it.",
+      "Here’s the order number. Check that the status is Draft.",
+      "To make a correction, select Edit order. When you’re ready, choose Confirm booking.",
+      "For now, we’ll leave this order in draft."
+    ]
+  },
+  {
+    "id": "projects",
+    "seconds": 16,
+    "transcript": [
+      "In Projects, select New project and choose the customer.",
+      "Enter the booking dates and shipment references.",
+      "Save the project, then select it when adding the first job."
+    ]
+  },
+  {
+    "id": "document-intake",
+    "seconds": 18,
+    "transcript": [
+      "Select the tab that matches your file before uploading it.",
+      "Choose Upload document, select the file, then choose Read document.",
+      "Open the review and compare each extracted field with the original."
+    ]
+  },
+  {
+    "id": "customer-portal",
+    "seconds": 17,
+    "transcript": [
+      "Choose New request and enter your reference and locations.",
+      "Add the collection time, delivery deadline and cargo details.",
+      "Save a draft to check the details, then submit it for review."
+    ]
+  },
+  {
+    "id": "loads",
+    "seconds": 18,
+    "transcript": [
+      "Find compatible orders under Unplanned orders.",
+      "Choose Build load and check the selected weight against vehicle capacity.",
+      "Save the load. Open it under Saved loads to create a trip."
+    ]
+  },
+  {
+    "id": "routes",
+    "seconds": 19,
+    "transcript": [
+      "Select a trip and check its departure time and final appointment.",
+      "Set the optimisation goal and add a route alternative.",
+      "Calculate and compare the routes. Select the one that meets the delivery window."
+    ]
+  },
+  {
+    "id": "trips",
+    "seconds": 16,
+    "transcript": [
+      "Open the trip sheet and check the linked orders.",
+      "Verify the driver, vehicle and departure time.",
+      "Review the stop sequence and resolve any warnings before dispatch."
+    ]
+  },
+  {
+    "id": "tracking",
+    "seconds": 16,
+    "transcript": [
+      "Find the shipment and select Track order.",
+      "Check the milestone timeline and the latest trip update.",
+      "At delivery, attach the signed proof and save the delivery details."
+    ]
+  },
+  {
+    "id": "driver-workspace",
+    "seconds": 17,
+    "transcript": [
+      "Open your assigned trip and check the vehicle and stops.",
+      "Accept the trip and complete the inspection before checking in.",
+      "Start the trip and record your arrival at each stop."
+    ]
+  },
+  {
+    "id": "border-clearance",
+    "seconds": 19,
+    "transcript": [
+      "Record arrival at the checkpoint and register the crossing.",
+      "If customs places a hold, record the reason and wait for release.",
+      "Record the release, then continue with the truck or log the carrier handoff."
+    ]
+  },
+  {
+    "id": "multimodal-journey",
+    "seconds": 19,
+    "transcript": [
+      "Open the shipment in Tracking and plan a multimodal journey.",
+      "Choose rail or water. Set both terminals and save the journey.",
+      "Record each handoff and the final delivery under the same shipment reference."
+    ]
+  },
+  {
+    "id": "customer-billing",
+    "seconds": 18,
+    "transcript": [
+      "Open Customer invoices and find the delivered orders awaiting billing.",
+      "Create an invoice for one customer and check the selected orders.",
+      "Preview the charges and tax totals before saving the draft."
+    ]
+  },
+  {
+    "id": "proforma-invoices",
+    "seconds": 18,
+    "transcript": [
+      "Under Proforma invoices, choose Create proforma.",
+      "Select a customer and the delivered orders. Check the totals and save.",
+      "When ready, convert the proforma to a draft invoice for review."
+    ]
+  },
+  {
+    "id": "carrier-invoice-audit",
+    "seconds": 20,
+    "transcript": [
+      "Open the carrier invoice and match it to the delivered trip.",
+      "Enter any extra charges, then run the invoice audit.",
+      "Compare the rate, fuel, extras and delivery proof. Resolve differences before settlement."
+    ]
+  },
+  {
+    "id": "settlements",
+    "seconds": 18,
+    "transcript": [
+      "Choose Create settlement and select the completed trip.",
+      "Select the driver or carrier and verify the amount due.",
+      "Request approval. Record payment separately with the actual payment reference."
+    ]
+  },
+  {
+    "id": "costing",
+    "seconds": 16,
+    "transcript": [
+      "Open the cost ledger and set the date range.",
+      "Select a trip or vehicle, then choose Apply.",
+      "Open the source transactions to check how each expense was allocated."
+    ]
+  },
+  {
+    "id": "profitability",
+    "seconds": 19,
+    "transcript": [
+      "Choose a reporting period and group the results by shipment.",
+      "Run the report. Compare issued revenue with the cost of all legs.",
+      "Open supporting records to verify the margin and check for duplicate costs."
+    ]
+  },
+  {
+    "id": "revenue-leakage",
+    "seconds": 18,
+    "transcript": [
+      "Run the report for the service period you want to review.",
+      "Filter the exception register by type and inspect the amount at risk.",
+      "Open the source record to check which charge or delivery proof is missing."
+    ]
+  },
+  {
+    "id": "reports",
+    "seconds": 17,
+    "transcript": [
+      "Use Find a report to search the catalogue.",
+      "Open a report and set the date range and filters.",
+      "Choose Run report. For larger results, run it in the background and check Run history."
+    ]
+  },
+  {
+    "id": "executive-dashboard",
+    "seconds": 16,
+    "transcript": [
+      "Check the branch and refresh the dashboard.",
+      "Compare trips in progress with the available trucks.",
+      "Open the exceptions card to see which issues need attention first."
+    ]
+  },
+  {
+    "id": "role-dashboard",
+    "seconds": 16,
+    "transcript": [
+      "Choose a workspace role to focus the dashboard.",
+      "Check the indicators for that role and review urgent exceptions.",
+      "Choose Show all exceptions to see the full list."
+    ]
+  },
+  {
+    "id": "live-operations",
+    "seconds": 16,
+    "transcript": [
+      "Start with the delayed or at risk trips.",
+      "Use the delay filter to narrow the list.",
+      "Select the trip on the fleet map to check its last stop and next appointment."
+    ]
+  },
+  {
+    "id": "ai-forecasting",
+    "seconds": 17,
+    "transcript": [
+      "Open Demand and capacity outlook and choose the forecast horizon.",
+      "Compare booked pickups with the weekday estimate.",
+      "Check the supporting records before planning extra capacity."
+    ]
+  },
+  {
+    "id": "operations-agents",
+    "seconds": 19,
+    "transcript": [
+      "Choose New agent proposal, then select the action and source record.",
+      "Preview the proposed action and check the details against the source.",
+      "Submit it for approval. A different reviewer must make the decision."
+    ]
+  },
+  {
+    "id": "vehicles-availability",
+    "seconds": 16,
+    "transcript": [
+      "Open the vehicle and check the availability calendar.",
+      "Choose Change availability and enter the new status and dates.",
+      "Apply the change and verify the updated calendar."
+    ]
+  },
+  {
+    "id": "drivers",
+    "seconds": 18,
+    "transcript": [
+      "Choose Add driver or resource and enter the driver code and name.",
+      "Check the licence class, number and expiry date.",
+      "Save the record and check the availability calendar before assigning a trip."
+    ]
+  },
+  {
+    "id": "compliance-safety",
+    "seconds": 18,
+    "transcript": [
+      "Filter the register by priority to find a renewal that is due.",
+      "Open the requirement and check the due date and evidence.",
+      "Update the evidence and check the workflow history for the new entry."
+    ]
+  },
+  {
+    "id": "lifecycle-costs",
+    "seconds": 18,
+    "transcript": [
+      "Choose the vehicle and reporting dates, then run the report.",
+      "Compare operating costs with acquisition or lease costs.",
+      "Check the recorded distance before interpreting the cost per kilometre."
+    ]
+  },
+  {
+    "id": "workshop-maintenance",
+    "seconds": 18,
+    "transcript": [
+      "Create a job card for the vehicle. Enter the complaint and priority.",
+      "Start work and record the parts used against the job card.",
+      "Review the repair details and costs before completing the job."
+    ]
+  },
+  {
+    "id": "spare-parts",
+    "seconds": 17,
+    "transcript": [
+      "In Stock by bin, locate the part and check the available quantity.",
+      "Reserve the required quantity for the job card.",
+      "Open Reservations and issue the parts when the technician collects them."
+    ]
+  },
+  {
+    "id": "tyres",
+    "seconds": 17,
+    "transcript": [
+      "Choose the vehicle and select the fitted tyre on the wheel layout.",
+      "Check the serial number and choose Return to store.",
+      "Record the removal and check that the tyre appears in warehouse stock."
+    ]
+  },
+  {
+    "id": "fuel",
+    "seconds": 16,
+    "transcript": [
+      "Choose Record fuel fill and select the vehicle.",
+      "Enter the date, odometer reading, fuel quantity and price.",
+      "Save the fill and use Variances only to review unusual readings."
+    ]
+  },
+  {
+    "id": "carrier-network",
+    "seconds": 18,
+    "transcript": [
+      "Open the tender board and create a tender for the lane.",
+      "Invite eligible carriers and check the request before publishing.",
+      "Record the responses and compare the offers before making an award."
+    ]
+  },
+  {
+    "id": "document-center",
+    "seconds": 17,
+    "transcript": [
+      "Search the document register by reference or source.",
+      "Open Details and check the record linked to the document.",
+      "Use Upload revision to replace the file while keeping its history."
+    ]
+  },
+  {
+    "id": "document-designer",
+    "seconds": 17,
+    "transcript": [
+      "Choose the document type and open a template or create one.",
+      "Arrange the fields on the canvas and preview a transaction.",
+      "Save a draft and check the print preview before publishing a version."
+    ]
+  },
+  {
+    "id": "partner-access",
+    "seconds": 15,
+    "transcript": [
+      "Check the branch and choose Create partner account.",
+      "Select the partner type and the matching record.",
+      "Verify the linked identity and branch before creating the account."
+    ]
+  },
+  {
+    "id": "master-data",
+    "seconds": 18,
+    "transcript": [
+      "Select the master data domain and register.",
+      "Search by code or name, including inactive records, to avoid duplicates.",
+      "For a new entry, choose New record, complete the required fields and save."
+    ]
+  },
+  {
+    "id": "tax-categories",
+    "seconds": 17,
+    "transcript": [
+      "In Master Data, choose Tax categories and add a record.",
+      "Enter a code, name and percentage for each tax component.",
+      "Save the category and select it on the applicable charge code."
+    ]
+  },
+  {
+    "id": "rates-contracts",
+    "seconds": 16,
+    "transcript": [
+      "Select New rate and choose the customer contract.",
+      "Set the lane, rate basis, amount and effective dates.",
+      "Submit for approval and check the approved rate with Preview quote."
+    ]
+  },
+  {
+    "id": "setup",
+    "seconds": 17,
+    "transcript": [
+      "Open Operating setup and check the organisation and branch.",
+      "Review the country, currency, time zone and seller address.",
+      "Save organisation changes and branch defaults separately."
+    ]
+  },
+  {
+    "id": "number-series",
+    "seconds": 15,
+    "transcript": [
+      "Find the record type whose numbering you want to change.",
+      "Enter the prefix, next value and number of digits.",
+      "Check the preview for the next reference before saving."
+    ]
+  },
+  {
+    "id": "feature-flags",
+    "seconds": 17,
+    "transcript": [
+      "Check the organisation first. Each switch affects all its branches.",
+      "Read the description and change the required switch.",
+      "Save that row and verify the displayed status."
+    ]
+  },
+  {
+    "id": "notification-settings",
+    "seconds": 18,
+    "transcript": [
+      "After the email relay is configured, select the alert events and save.",
+      "In My email preferences, enable emails and choose your language.",
+      "Save your preferences and send a test email to yourself."
+    ]
+  },
+  {
+    "id": "global-settings",
+    "seconds": 18,
+    "transcript": [
+      "In Global Settings, open the mail relay setup.",
+      "Enter the approved server, port, connection security and sender address.",
+      "Save the settings, then check delivery from Notifications and Email."
+    ]
+  },
+  {
+    "id": "integration-center",
+    "seconds": 18,
+    "transcript": [
+      "Open the event outbox and search by document reference.",
+      "Check the event type and destination before opening the details.",
+      "View delivery attempts to see the latest result and failure reason."
+    ]
+  },
+  {
+    "id": "connector-setup",
+    "seconds": 18,
+    "transcript": [
+      "Select Add connector. Enter a unique key and a clear name.",
+      "Choose the provider and direction, then check the field mappings.",
+      "Save the connector and test the configuration locally before use."
+    ]
+  },
+  {
+    "id": "gps-maps",
+    "seconds": 18,
+    "transcript": [
+      "In the integration centre, open the location and maps setup.",
+      "Prepare the tracking connector and check its six field mappings.",
+      "Validate a sample message. Check the vehicle, time and coordinates."
+    ]
+  },
+  {
+    "id": "erp-retries",
+    "seconds": 18,
+    "transcript": [
+      "Open Delivery attempts and locate the invoice reference.",
+      "Check the failure reason, retry count and limit in the retry history.",
+      "Look for the acknowledgement after recovery. A receipt does not record payment."
+    ]
+  },
+  {
+    "id": "accounting-mappings",
+    "seconds": 19,
+    "transcript": [
+      "Choose the accounting provider and destination, then select New mapping.",
+      "Select the accounting target and enter its external identifier.",
+      "Save the mapping and validate a document to find missing entries."
+    ]
+  },
+  {
+    "id": "tenants",
+    "seconds": 17,
+    "transcript": [
+      "Select New tenant and enter the organisation code and name.",
+      "Choose the group and country, then enter the first branch.",
+      "Review the concurrent user limit before creating the tenant."
+    ]
+  },
+  {
+    "id": "branches",
+    "seconds": 17,
+    "transcript": [
+      "In the branch directory, find the branch and choose Edit.",
+      "Check the name and time zone. The branch code stays the same.",
+      "Save your changes and verify which users can access this branch."
+    ]
+  },
+  {
+    "id": "roles",
+    "seconds": 17,
+    "transcript": [
+      "Open the role and review its modules and sensitive actions.",
+      "For a custom role, select only the permissions the job requires.",
+      "Save your changes and verify the assigned users."
+    ]
+  },
+  {
+    "id": "tenant-users",
+    "seconds": 16,
+    "transcript": [
+      "Check the organisation, then search for the username.",
+      "Choose Manage to review access, or Edit email to correct the address.",
+      "Save the change and open History to verify it."
+    ]
+  },
+  {
+    "id": "audit-trail",
+    "seconds": 17,
+    "transcript": [
+      "Check the organisation and narrow the time range.",
+      "Filter by the user or event you want to investigate.",
+      "Open the matching entry and check the affected record and timestamp."
+    ]
+  },
+  {
+    "id": "system-health",
+    "seconds": 17,
+    "transcript": [
+      "Refresh the health screen and check the latest check time.",
+      "Review service diagnostics for any service that needs attention.",
+      "Note the affected service and timestamp when reporting the issue."
+    ]
+  },
+  {
+    "id": "ask-dyna",
+    "seconds": 18,
+    "transcript": [
+      "Check the branch and open Ask Dyna from the header.",
+      "Try asking, how do I create an order? Then select Ask.",
+      "Follow the steps available to your role. Start a new chat to change topics."
+    ]
+  },
+  {
+    "id": "team-chat",
+    "seconds": 15,
+    "transcript": [
+      "Open Team chat in the header.",
+      "Search for a colleague and check the selected name.",
+      "Type your message and choose Send. Return to conversations to see replies."
+    ]
+  },
+  {
+    "id": "notifications",
+    "seconds": 17,
+    "transcript": [
+      "Open the bell in the header to see unread alerts.",
+      "Check the severity and select an alert to open its record.",
+      "After reviewing the visible alerts, mark the ones shown as read."
+    ]
+  }
+]
